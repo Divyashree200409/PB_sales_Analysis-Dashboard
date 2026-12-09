@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Product,Category,Quantity,Unit_Price,Total_Sales,City,Payment_Mode,Customer_Type
+PBI00139,01-Jan-2025,Tender Coconut,Cup,4,?90.00,?360.00,Pune,Cash,New
+PBI00610,02-Jan-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Pune,UPI,Returning
+PBI00784,03-Jan-2025,Pistachio,Family Pack,3,?280.00,?840.00,Kochi,UPI,Returning
+PBI00661,03-Jan-2025,Black Currant,Cone,3,?85.00,?255.00,Coimbatore,UPI,New
+PBI00263,03-Jan-2025,Pistachio,Family Pack,1,?280.00,?280.00,Pune,UPI,New
+PBI00328,03-Jan-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Coimbatore,UPI,Returning
+PBI00071,04-Jan-2025,Belgian Chocolate,Family Pack,5,?250.00,"?1,250.00",Mysuru,UPI,Returning
+PBI00208,04-Jan-2025,Black Currant,Cone,2,?85.00,?170.00,Mysuru,Cash,Returning
+PBI00709,04-Jan-2025,Chocolate,Cup,2,?70.00,?140.00,Kochi,Wallet,New
+PBI00578,04-Jan-2025,Strawberry,Cup,2,?65.00,?130.00,Bengaluru,Cash,New
+PBI00855,04-Jan-2025,Vanilla,Cup,3,?60.00,?180.00,Pune,UPI,Returning
+PBI00136,04-Jan-2025,Black Currant,Cone,6,?85.00,?510.00,Pune,UPI,Returning
+PBI00602,05-Jan-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Mumbai,UPI,Returning
+PBI00323,05-Jan-2025,Mango,Cone,2,?75.00,?150.00,Coimbatore,Cash,Returning
+PBI00019,05-Jan-2025,Tender Coconut,Cup,1,?90.00,?90.00,Pune,Cash,Returning
+PBI00853,07-Jan-2025,Black Currant,Cone,1,?85.00,?85.00,Bengaluru,UPI,Returning
+PBI00477,07-Jan-2025,Butterscotch,Cone,1,?80.00,?80.00,Bengaluru,UPI,New
+PBI00402,07-Jan-2025,Black Currant,Cone,5,?85.00,?425.00,Mysuru,Card,Returning
+PBI00422,08-Jan-2025,Mango,Cone,3,?75.00,?225.00,Coimbatore,UPI,Returning
+PBI00560,08-Jan-2025,Butterscotch,Cone,1,?80.00,?80.00,Bengaluru,UPI,Returning
+PBI00119,08-Jan-2025,Butterscotch,Cone,1,?80.00,?80.00,Coimbatore,UPI,Returning
+PBI00099,08-Jan-2025,Tender Coconut,Cup,1,?90.00,?90.00,Mysuru,UPI,New
+PBI00670,08-Jan-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Coimbatore,Cash,Returning
+PBI00876,09-Jan-2025,Mango,Cone,1,?75.00,?75.00,Kochi,Card,Returning
+PBI00909,09-Jan-2025,Pistachio,Family Pack,2,?280.00,?560.00,Bengaluru,UPI,New
+PBI00565,10-Jan-2025,Butterscotch,Cone,2,?80.00,?160.00,Coimbatore,Wallet,Returning
+PBI00103,10-Jan-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Chennai,UPI,New
+PBI00848,11-Jan-2025,Black Currant,Cone,3,?85.00,?255.00,Mumbai,UPI,Returning
+PBI00704,11-Jan-2025,Chocolate,Cup,1,?70.00,?70.00,Hyderabad,UPI,Returning
+PBI00367,11-Jan-2025,Tender Coconut,Cup,2,?90.00,?180.00,Coimbatore,Cash,New
+PBI00795,12-Jan-2025,Vanilla,Cup,1,?60.00,?60.00,Bengaluru,UPI,Returning
+PBI00122,12-Jan-2025,Tender Coconut,Cup,5,?90.00,?450.00,Bengaluru,Cash,Returning
+PBI00098,12-Jan-2025,Tender Coconut,Cup,5,?90.00,?450.00,Coimbatore,UPI,New
+PBI00055,13-Jan-2025,Tender Coconut,Cup,1,?90.00,?90.00,Hyderabad,Card,Returning
+PBI00080,13-Jan-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Bengaluru,UPI,Returning
+PBI00511,13-Jan-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Hyderabad,Card,Returning
+PBI00350,13-Jan-2025,Mango,Cone,4,?75.00,?300.00,Mumbai,Wallet,Returning
+PBI00726,13-Jan-2025,Tender Coconut,Cup,4,?90.00,?360.00,Hyderabad,UPI,New
+PBI00516,14-Jan-2025,Chocolate,Cup,3,?70.00,?210.00,Hyderabad,UPI,New
+PBI00385,14-Jan-2025,Strawberry,Cup,1,?65.00,?65.00,Coimbatore,UPI,Returning
+PBI00887,14-Jan-2025,Black Currant,Cone,3,?85.00,?255.00,Coimbatore,UPI,Returning
+PBI00206,14-Jan-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Hyderabad,Cash,Returning
+PBI00008,14-Jan-2025,Chocolate,Cup,2,?70.00,?140.00,Mysuru,UPI,Returning
+PBI00020,15-Jan-2025,Tender Coconut,Cup,1,?90.00,?90.00,Mumbai,UPI,Returning
+PBI00530,16-Jan-2025,Pistachio,Family Pack,3,?280.00,?840.00,Chennai,Card,Returning
+PBI00834,16-Jan-2025,Strawberry,Cup,5,?65.00,?325.00,Chennai,Card,New
+PBI00541,16-Jan-2025,Mango,Cone,3,?75.00,?225.00,Kochi,Card,Returning
+PBI00585,16-Jan-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Pune,Cash,Returning
+PBI00199,17-Jan-2025,Tender Coconut,Cup,3,?90.00,?270.00,Bengaluru,UPI,Returning
+PBI00238,17-Jan-2025,Black Currant,Cone,3,?85.00,?255.00,Pune,UPI,Returning
+PBI00754,18-Jan-2025,Mango,Cone,4,?75.00,?300.00,Pune,Cash,Returning
+PBI00714,18-Jan-2025,Strawberry,Cup,6,?65.00,?390.00,Bengaluru,Card,New
+PBI00644,18-Jan-2025,Black Currant,Cone,2,?85.00,?170.00,Pune,UPI,New
+PBI00949,18-Jan-2025,Black Currant,Cone,2,?85.00,?170.00,Mumbai,Cash,Returning
+PBI00648,19-Jan-2025,Strawberry,Cup,3,?65.00,?195.00,Kochi,Card,New
+PBI00687,19-Jan-2025,Chocolate,Cup,3,?70.00,?210.00,Chennai,Cash,Returning
+PBI00902,19-Jan-2025,Chocolate,Cup,3,?70.00,?210.00,Hyderabad,UPI,Returning
+PBI00696,20-Jan-2025,Black Currant,Cone,2,?85.00,?170.00,Coimbatore,Wallet,Returning
+PBI00381,20-Jan-2025,Strawberry,Cup,4,?65.00,?260.00,Pune,Card,Returning
+PBI00768,20-Jan-2025,Black Currant,Cone,1,?85.00,?85.00,Coimbatore,Cash,New
+PBI00635,21-Jan-2025,Chocolate,Cup,5,?70.00,?350.00,Mumbai,Card,Returning
+PBI00436,21-Jan-2025,Strawberry,Cup,4,?65.00,?260.00,Mumbai,Cash,Returning
+PBI00599,22-Jan-2025,Strawberry,Cup,2,?65.00,?130.00,Coimbatore,UPI,Returning
+PBI00940,22-Jan-2025,Strawberry,Cup,5,?65.00,?325.00,Mysuru,Cash,Returning
+PBI00783,22-Jan-2025,Vanilla,Cup,2,?60.00,?120.00,Coimbatore,Cash,Returning
+PBI00269,24-Jan-2025,Butterscotch,Cone,3,?80.00,?240.00,Hyderabad,UPI,Returning
+PBI00955,24-Jan-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Kochi,UPI,New
+PBI00537,24-Jan-2025,Pistachio,Family Pack,6,?280.00,"?1,680.00",Hyderabad,UPI,Returning
+PBI00084,25-Jan-2025,Butterscotch,Cone,3,?80.00,?240.00,Hyderabad,Card,Returning
+PBI00653,25-Jan-2025,Strawberry,Cup,3,?65.00,?195.00,Mumbai,UPI,Returning
+PBI00340,25-Jan-2025,Mango,Cone,1,?75.00,?75.00,Mumbai,UPI,New
+PBI00338,25-Jan-2025,Chocolate,Cup,1,?70.00,?70.00,Pune,UPI,Returning
+PBI00547,26-Jan-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Mumbai,UPI,Returning
+PBI00189,27-Jan-2025,Pistachio,Family Pack,2,?280.00,?560.00,Chennai,Cash,Returning
+PBI00681,27-Jan-2025,Butterscotch,Cone,5,?80.00,?400.00,Mumbai,Card,Returning
+PBI00244,27-Jan-2025,Strawberry,Cup,5,?65.00,?325.00,Hyderabad,UPI,Returning
+PBI00469,28-Jan-2025,Strawberry,Cup,3,?65.00,?195.00,Chennai,Card,Returning
+PBI00100,28-Jan-2025,Mango,Cone,6,?75.00,?450.00,Coimbatore,UPI,New
+PBI00646,28-Jan-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Pune,UPI,New
+PBI00224,29-Jan-2025,Pistachio,Family Pack,1,?280.00,?280.00,Mysuru,Card,Returning
+PBI00211,29-Jan-2025,Vanilla,Cup,2,?60.00,?120.00,Mumbai,UPI,Returning
+PBI00873,29-Jan-2025,Strawberry,Cup,1,?65.00,?65.00,Kochi,Card,Returning
+PBI00517,30-Jan-2025,Butterscotch,Cone,1,?80.00,?80.00,Kochi,Card,Returning
+PBI00814,30-Jan-2025,Butterscotch,Cone,2,?80.00,?160.00,Bengaluru,UPI,Returning
+PBI00657,30-Jan-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Chennai,UPI,New
+PBI00232,31-Jan-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Coimbatore,UPI,Returning
+PBI00971,01-Feb-2025,Chocolate,Cup,5,?70.00,?350.00,Bengaluru,UPI,New
+PBI00594,01-Feb-2025,Butterscotch,Cone,2,?80.00,?160.00,Chennai,Card,New
+PBI00515,01-Feb-2025,Tender Coconut,Cup,3,?90.00,?270.00,Coimbatore,Cash,Returning
+PBI00017,02-Feb-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Coimbatore,Cash,Returning
+PBI00863,02-Feb-2025,Tender Coconut,Cup,4,?90.00,?360.00,Pune,Cash,New
+PBI00906,03-Feb-2025,Pistachio,Family Pack,3,?280.00,?840.00,Pune,Cash,New
+PBI00448,04-Feb-2025,Chocolate,Cup,3,?70.00,?210.00,Mumbai,UPI,Returning
+PBI00394,04-Feb-2025,Tender Coconut,Cup,4,?90.00,?360.00,Mumbai,UPI,Returning
+PBI00326,05-Feb-2025,Mango,Cone,1,?75.00,?75.00,Kochi,Card,New
+PBI00321,05-Feb-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Hyderabad,UPI,New
+PBI00180,05-Feb-2025,Chocolate,Cup,5,?70.00,?350.00,Kochi,Cash,New
+PBI00890,06-Feb-2025,Tender Coconut,Cup,5,?90.00,?450.00,Kochi,UPI,Returning
+PBI00226,07-Feb-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Coimbatore,Cash,New
+PBI00717,07-Feb-2025,Strawberry,Cup,3,?65.00,?195.00,Bengaluru,Card,Returning
+PBI00803,07-Feb-2025,Black Currant,Cone,4,?85.00,?340.00,Kochi,Card,Returning
+PBI00437,08-Feb-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Mumbai,Card,Returning
+PBI00085,08-Feb-2025,Mango,Cone,2,?75.00,?150.00,Kochi,Wallet,New
+PBI00859,08-Feb-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Pune,UPI,Returning
+PBI00225,09-Feb-2025,Pistachio,Family Pack,3,?280.00,?840.00,Chennai,UPI,New
+PBI00755,09-Feb-2025,Chocolate,Cup,3,?70.00,?210.00,Hyderabad,UPI,Returning
+PBI00273,09-Feb-2025,Mango,Cone,3,?75.00,?225.00,Chennai,Card,Returning
+PBI00467,10-Feb-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Mumbai,Cash,New
+PBI00275,10-Feb-2025,Black Currant,Cone,4,?85.00,?340.00,Kochi,Cash,Returning
+PBI00528,10-Feb-2025,Strawberry,Cup,2,?65.00,?130.00,Mysuru,Cash,Returning
+PBI00575,10-Feb-2025,Strawberry,Cup,3,?65.00,?195.00,Pune,UPI,New
+PBI00261,10-Feb-2025,Chocolate,Cup,5,?70.00,?350.00,Coimbatore,Card,Returning
+PBI00354,11-Feb-2025,Mango,Cone,5,?75.00,?375.00,Bengaluru,Wallet,Returning
+PBI00197,11-Feb-2025,Pistachio,Family Pack,1,?280.00,?280.00,Chennai,UPI,New
+PBI00151,11-Feb-2025,Butterscotch,Cone,4,?80.00,?320.00,Mumbai,Cash,Returning
+PBI00420,11-Feb-2025,Butterscotch,Cone,3,?80.00,?240.00,Mysuru,UPI,Returning
+PBI00359,12-Feb-2025,Vanilla,Cup,1,?60.00,?60.00,Coimbatore,UPI,New
+PBI00342,12-Feb-2025,Chocolate,Cup,3,?70.00,?210.00,Chennai,UPI,Returning
+PBI00881,12-Feb-2025,Chocolate,Cup,3,?70.00,?210.00,Kochi,Cash,Returning
+PBI00416,13-Feb-2025,Vanilla,Cup,2,?60.00,?120.00,Chennai,UPI,Returning
+PBI00074,13-Feb-2025,Chocolate,Cup,1,?70.00,?70.00,Mysuru,Cash,New
+PBI00643,14-Feb-2025,Vanilla,Cup,3,?60.00,?180.00,Mumbai,Card,Returning
+PBI00700,14-Feb-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Mumbai,Card,Returning
+PBI00618,15-Feb-2025,Tender Coconut,Cup,3,?90.00,?270.00,Pune,Wallet,New
+PBI00102,15-Feb-2025,Strawberry,Cup,4,?65.00,?260.00,Mysuru,UPI,Returning
+PBI00786,16-Feb-2025,Butterscotch,Cone,2,?80.00,?160.00,Pune,Card,New
+PBI00604,16-Feb-2025,Cookies & Cream,Family Pack,5,?220.00,"?1,100.00",Mumbai,Card,Returning
+PBI00499,17-Feb-2025,Pistachio,Family Pack,1,?280.00,?280.00,Mumbai,UPI,Returning
+PBI00932,17-Feb-2025,Strawberry,Cup,3,?65.00,?195.00,Pune,UPI,Returning
+PBI00364,18-Feb-2025,Butterscotch,Cone,3,?80.00,?240.00,Pune,UPI,Returning
+PBI00005,18-Feb-2025,Tender Coconut,Cup,1,?90.00,?90.00,Hyderabad,UPI,Returning
+PBI00708,18-Feb-2025,Butterscotch,Cone,3,?80.00,?240.00,Coimbatore,Wallet,New
+PBI00316,18-Feb-2025,Strawberry,Cup,4,?65.00,?260.00,Bengaluru,UPI,New
+PBI00249,19-Feb-2025,Butterscotch,Cone,1,?80.00,?80.00,Mumbai,UPI,New
+PBI00705,19-Feb-2025,Black Currant,Cone,5,?85.00,?425.00,Coimbatore,UPI,New
+PBI00804,19-Feb-2025,Chocolate,Cup,1,?70.00,?70.00,Kochi,Card,New
+PBI00999,20-Feb-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Coimbatore,Cash,New
+PBI00109,20-Feb-2025,Butterscotch,Cone,1,?80.00,?80.00,Bengaluru,Card,New
+PBI00844,21-Feb-2025,Black Currant,Cone,5,?85.00,?425.00,Kochi,Cash,Returning
+PBI00083,21-Feb-2025,Strawberry,Cup,2,?65.00,?130.00,Coimbatore,UPI,New
+PBI00514,22-Feb-2025,Strawberry,Cup,3,?65.00,?195.00,Pune,UPI,Returning
+PBI01000,22-Feb-2025,Mango,Cone,4,?75.00,?300.00,Chennai,Cash,New
+PBI00013,22-Feb-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Hyderabad,Cash,New
+PBI00010,23-Feb-2025,Tender Coconut,Cup,3,?90.00,?270.00,Mumbai,Wallet,Returning
+PBI00176,23-Feb-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Chennai,Card,Returning
+PBI00737,25-Feb-2025,Black Currant,Cone,2,?85.00,?170.00,Pune,UPI,Returning
+PBI00679,25-Feb-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Mumbai,UPI,Returning
+PBI00959,26-Feb-2025,Chocolate,Cup,5,?70.00,?350.00,Mumbai,UPI,Returning
+PBI00742,27-Feb-2025,Butterscotch,Cone,3,?80.00,?240.00,Bengaluru,Card,Returning
+PBI00324,27-Feb-2025,Strawberry,Cup,1,?65.00,?65.00,Mysuru,Wallet,Returning
+PBI00415,27-Feb-2025,Tender Coconut,Cup,3,?90.00,?270.00,Mysuru,UPI,Returning
+PBI00058,27-Feb-2025,Black Currant,Cone,2,?85.00,?170.00,Mysuru,Card,New
+PBI00767,27-Feb-2025,Vanilla,Cup,2,?60.00,?120.00,Mysuru,UPI,Returning
+PBI00966,27-Feb-2025,Black Currant,Cone,4,?85.00,?340.00,Pune,UPI,New
+PBI00267,28-Feb-2025,Strawberry,Cup,1,?65.00,?65.00,Chennai,Cash,New
+PBI00230,28-Feb-2025,Pistachio,Family Pack,2,?280.00,?560.00,Mumbai,Cash,Returning
+PBI00461,28-Feb-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Kochi,Cash,Returning
+PBI00586,28-Feb-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Mysuru,UPI,New
+PBI00543,28-Feb-2025,Butterscotch,Cone,5,?80.00,?400.00,Mumbai,UPI,New
+PBI00145,01-Mar-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Mumbai,UPI,New
+PBI00662,01-Mar-2025,Butterscotch,Cone,1,?80.00,?80.00,Kochi,Card,New
+PBI00248,01-Mar-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Mumbai,UPI,Returning
+PBI00961,02-Mar-2025,Black Currant,Cone,1,?85.00,?85.00,Coimbatore,UPI,Returning
+PBI00552,02-Mar-2025,Tender Coconut,Cup,3,?90.00,?270.00,Mumbai,Cash,Returning
+PBI00756,02-Mar-2025,Mango,Cone,1,?75.00,?75.00,Mumbai,UPI,New
+PBI00956,03-Mar-2025,Black Currant,Cone,6,?85.00,?510.00,Pune,Cash,New
+PBI00673,03-Mar-2025,Black Currant,Cone,2,?85.00,?170.00,Chennai,Card,Returning
+PBI00669,03-Mar-2025,Tender Coconut,Cup,2,?90.00,?180.00,Mumbai,Card,New
+PBI00218,04-Mar-2025,Black Currant,Cone,3,?85.00,?255.00,Mumbai,UPI,New
+PBI00475,04-Mar-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Coimbatore,UPI,New
+PBI00931,04-Mar-2025,Butterscotch,Cone,3,?80.00,?240.00,Chennai,Cash,Returning
+PBI00623,04-Mar-2025,Vanilla,Cup,1,?60.00,?60.00,Mumbai,UPI,Returning
+PBI00015,04-Mar-2025,Strawberry,Cup,3,?65.00,?195.00,Chennai,Card,Returning
+PBI00790,05-Mar-2025,Chocolate,Cup,5,?70.00,?350.00,Mysuru,Card,New
+PBI00852,05-Mar-2025,Black Currant,Cone,3,?85.00,?255.00,Pune,UPI,Returning
+PBI00213,06-Mar-2025,Vanilla,Cup,1,?60.00,?60.00,Pune,UPI,Returning
+PBI00772,06-Mar-2025,Strawberry,Cup,2,?65.00,?130.00,Mumbai,Cash,Returning
+PBI00298,06-Mar-2025,Tender Coconut,Cup,2,?90.00,?180.00,Mumbai,UPI,Returning
+PBI00410,07-Mar-2025,Tender Coconut,Cup,2,?90.00,?180.00,Coimbatore,UPI,Returning
+PBI00023,07-Mar-2025,Tender Coconut,Cup,4,?90.00,?360.00,Bengaluru,UPI,Returning
+PBI00277,07-Mar-2025,Strawberry,Cup,3,?65.00,?195.00,Kochi,Cash,Returning
+PBI00819,07-Mar-2025,Vanilla,Cup,3,?60.00,?180.00,Hyderabad,UPI,New
+PBI00874,08-Mar-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Mysuru,UPI,Returning
+PBI00912,08-Mar-2025,Pistachio,Family Pack,1,?280.00,?280.00,Chennai,UPI,New
+PBI00341,09-Mar-2025,Butterscotch,Cone,2,?80.00,?160.00,Hyderabad,Card,New
+PBI00223,09-Mar-2025,Mango,Cone,1,?75.00,?75.00,Bengaluru,UPI,New
+PBI00446,09-Mar-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Mumbai,Cash,Returning
+PBI00314,09-Mar-2025,Chocolate,Cup,3,?70.00,?210.00,Hyderabad,UPI,Returning
+PBI00556,09-Mar-2025,Strawberry,Cup,2,?65.00,?130.00,Coimbatore,Card,Returning
+PBI00194,10-Mar-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Hyderabad,Cash,New
+PBI00358,10-Mar-2025,Vanilla,Cup,2,?60.00,?120.00,Coimbatore,UPI,New
+PBI00636,10-Mar-2025,Vanilla,Cup,2,?60.00,?120.00,Hyderabad,UPI,Returning
+PBI00322,11-Mar-2025,Pistachio,Family Pack,3,?280.00,?840.00,Mumbai,Cash,New
+PBI00753,11-Mar-2025,Vanilla,Cup,1,?60.00,?60.00,Hyderabad,Card,Returning
+PBI00592,11-Mar-2025,Black Currant,Cone,3,?85.00,?255.00,Mumbai,Card,Returning
+PBI00419,13-Mar-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Kochi,Card,Returning
+PBI00735,13-Mar-2025,Vanilla,Cup,3,?60.00,?180.00,Mysuru,UPI,Returning
+PBI00294,14-Mar-2025,Vanilla,Cup,2,?60.00,?120.00,Coimbatore,Card,New
+PBI00196,14-Mar-2025,Pistachio,Family Pack,2,?280.00,?560.00,Bengaluru,Cash,Returning
+PBI00701,14-Mar-2025,Strawberry,Cup,1,?65.00,?65.00,Mumbai,Card,Returning
+PBI00123,14-Mar-2025,Tender Coconut,Cup,4,?90.00,?360.00,Bengaluru,Cash,Returning
+PBI00395,15-Mar-2025,Mango,Cone,3,?75.00,?225.00,Mysuru,UPI,Returning
+PBI00675,15-Mar-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Kochi,Card,Returning
+PBI00535,15-Mar-2025,Mango,Cone,5,?75.00,?375.00,Mysuru,UPI,New
+PBI00087,15-Mar-2025,Tender Coconut,Cup,3,?90.00,?270.00,Mumbai,Card,Returning
+PBI00562,15-Mar-2025,Butterscotch,Cone,2,?80.00,?160.00,Coimbatore,Cash,Returning
+PBI00418,15-Mar-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Hyderabad,Card,New
+PBI00309,15-Mar-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Kochi,UPI,Returning
+PBI00041,16-Mar-2025,Vanilla,Cup,1,?60.00,?60.00,Pune,Cash,Returning
+PBI00833,16-Mar-2025,Cookies & Cream,Family Pack,6,?220.00,"?1,320.00",Coimbatore,UPI,New
+PBI00451,17-Mar-2025,Pistachio,Family Pack,2,?280.00,?560.00,Hyderabad,UPI,Returning
+PBI00593,17-Mar-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Bengaluru,UPI,New
+PBI00411,17-Mar-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Pune,Card,Returning
+PBI00066,17-Mar-2025,Tender Coconut,Cup,2,?90.00,?180.00,Mumbai,UPI,New
+PBI00641,17-Mar-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Pune,UPI,Returning
+PBI00318,18-Mar-2025,Pistachio,Family Pack,2,?280.00,?560.00,Mysuru,UPI,Returning
+PBI00258,18-Mar-2025,Butterscotch,Cone,2,?80.00,?160.00,Kochi,UPI,Returning
+PBI00308,18-Mar-2025,Butterscotch,Cone,4,?80.00,?320.00,Pune,UPI,Returning
+PBI00765,19-Mar-2025,Black Currant,Cone,3,?85.00,?255.00,Pune,UPI,Returning
+PBI00595,19-Mar-2025,Tender Coconut,Cup,3,?90.00,?270.00,Mysuru,UPI,New
+PBI00414,20-Mar-2025,Black Currant,Cone,1,?85.00,?85.00,Pune,UPI,Returning
+PBI00794,20-Mar-2025,Belgian Chocolate,Family Pack,5,?250.00,"?1,250.00",Kochi,Cash,New
+PBI00241,20-Mar-2025,Strawberry,Cup,2,?65.00,?130.00,Kochi,UPI,New
+PBI00519,20-Mar-2025,Pistachio,Family Pack,1,?280.00,?280.00,Mysuru,Card,Returning
+PBI00950,20-Mar-2025,Chocolate,Cup,4,?70.00,?280.00,Chennai,UPI,Returning
+PBI00984,20-Mar-2025,Mango,Cone,4,?75.00,?300.00,Mysuru,Card,Returning
+PBI00678,20-Mar-2025,Mango,Cone,3,?75.00,?225.00,Pune,Cash,New
+PBI00279,21-Mar-2025,Tender Coconut,Cup,2,?90.00,?180.00,Hyderabad,Card,Returning
+PBI00942,22-Mar-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Mumbai,Card,New
+PBI00233,23-Mar-2025,Butterscotch,Cone,3,?80.00,?240.00,Mumbai,Cash,New
+PBI00266,23-Mar-2025,Black Currant,Cone,3,?85.00,?255.00,Pune,UPI,Returning
+PBI00498,23-Mar-2025,Strawberry,Cup,3,?65.00,?195.00,Kochi,Cash,Returning
+PBI00335,23-Mar-2025,Strawberry,Cup,3,?65.00,?195.00,Mysuru,Card,Returning
+PBI00344,24-Mar-2025,Pistachio,Family Pack,1,?280.00,?280.00,Bengaluru,Card,New
+PBI00743,24-Mar-2025,Tender Coconut,Cup,2,?90.00,?180.00,Pune,UPI,Returning
+PBI00168,25-Mar-2025,Pistachio,Family Pack,1,?280.00,?280.00,Pune,Card,Returning
+PBI00081,25-Mar-2025,Pistachio,Family Pack,2,?280.00,?560.00,Chennai,UPI,New
+PBI00276,25-Mar-2025,Chocolate,Cup,1,?70.00,?70.00,Bengaluru,UPI,Returning
+PBI00561,25-Mar-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Mumbai,Cash,New
+PBI00612,25-Mar-2025,Strawberry,Cup,3,?65.00,?195.00,Pune,Cash,Returning
+PBI00440,25-Mar-2025,Vanilla,Cup,1,?60.00,?60.00,Coimbatore,UPI,Returning
+PBI00581,26-Mar-2025,Butterscotch,Cone,1,?80.00,?80.00,Chennai,UPI,New
+PBI00893,26-Mar-2025,Pistachio,Family Pack,2,?280.00,?560.00,Pune,UPI,Returning
+PBI00875,26-Mar-2025,Strawberry,Cup,1,?65.00,?65.00,Kochi,Cash,Returning
+PBI00655,27-Mar-2025,Pistachio,Family Pack,2,?280.00,?560.00,Chennai,UPI,Returning
+PBI00839,27-Mar-2025,Butterscotch,Cone,2,?80.00,?160.00,Mumbai,Card,New
+PBI00348,27-Mar-2025,Mango,Cone,1,?75.00,?75.00,Mysuru,UPI,Returning
+PBI00862,27-Mar-2025,Strawberry,Cup,2,?65.00,?130.00,Kochi,Wallet,New
+PBI00264,28-Mar-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Mysuru,UPI,Returning
+PBI00174,28-Mar-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Mysuru,Card,Returning
+PBI00995,28-Mar-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Coimbatore,Cash,New
+PBI00274,28-Mar-2025,Tender Coconut,Cup,1,?90.00,?90.00,Pune,Cash,Returning
+PBI00374,29-Mar-2025,Black Currant,Cone,2,?85.00,?170.00,Mumbai,Card,Returning
+PBI00896,29-Mar-2025,Strawberry,Cup,4,?65.00,?260.00,Chennai,UPI,Returning
+PBI00908,29-Mar-2025,Butterscotch,Cone,2,?80.00,?160.00,Kochi,UPI,Returning
+PBI00147,30-Mar-2025,Tender Coconut,Cup,2,?90.00,?180.00,Coimbatore,UPI,Returning
+PBI00445,30-Mar-2025,Mango,Cone,2,?75.00,?150.00,Chennai,Card,Returning
+PBI00417,30-Mar-2025,Chocolate,Cup,1,?70.00,?70.00,Mumbai,Wallet,New
+PBI00898,31-Mar-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Mumbai,UPI,New
+PBI00627,01-Apr-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Mysuru,UPI,New
+PBI00121,02-Apr-2025,Tender Coconut,Cup,1,?90.00,?90.00,Mumbai,Cash,Returning
+PBI00667,02-Apr-2025,Pistachio,Family Pack,2,?280.00,?560.00,Pune,Card,Returning
+PBI00911,03-Apr-2025,Butterscotch,Cone,6,?80.00,?480.00,Mysuru,UPI,New
+PBI00868,03-Apr-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Hyderabad,Card,Returning
+PBI00554,03-Apr-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Chennai,Cash,New
+PBI00851,03-Apr-2025,Belgian Chocolate,Family Pack,6,?250.00,"?1,500.00",Pune,UPI,Returning
+PBI00143,04-Apr-2025,Vanilla,Cup,4,?60.00,?240.00,Hyderabad,Wallet,New
+PBI00567,04-Apr-2025,Strawberry,Cup,1,?65.00,?65.00,Kochi,Cash,New
+PBI00884,04-Apr-2025,Mango,Cone,1,?75.00,?75.00,Pune,Cash,New
+PBI00760,04-Apr-2025,Pistachio,Family Pack,1,?280.00,?280.00,Mysuru,UPI,New
+PBI00625,04-Apr-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Pune,UPI,Returning
+PBI00254,05-Apr-2025,Black Currant,Cone,2,?85.00,?170.00,Mumbai,Card,Returning
+PBI00110,05-Apr-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Mysuru,Cash,Returning
+PBI00867,05-Apr-2025,Tender Coconut,Cup,2,?90.00,?180.00,Chennai,Cash,New
+PBI00156,05-Apr-2025,Strawberry,Cup,3,?65.00,?195.00,Hyderabad,Card,Returning
+PBI00028,06-Apr-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Bengaluru,UPI,New
+PBI00780,06-Apr-2025,Pistachio,Family Pack,2,?280.00,?560.00,Hyderabad,UPI,Returning
+PBI00079,06-Apr-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Coimbatore,Card,Returning
+PBI00964,06-Apr-2025,Strawberry,Cup,3,?65.00,?195.00,Mysuru,UPI,Returning
+PBI00957,08-Apr-2025,Vanilla,Cup,5,?60.00,?300.00,Coimbatore,Card,Returning
+PBI00994,08-Apr-2025,Tender Coconut,Cup,2,?90.00,?180.00,Coimbatore,UPI,New
+PBI00409,08-Apr-2025,Vanilla,Cup,2,?60.00,?120.00,Mumbai,Card,Returning
+PBI00616,08-Apr-2025,Pistachio,Family Pack,1,?280.00,?280.00,Bengaluru,UPI,Returning
+PBI00789,09-Apr-2025,Mango,Cone,4,?75.00,?300.00,Mumbai,UPI,New
+PBI00439,10-Apr-2025,Mango,Cone,2,?75.00,?150.00,Chennai,UPI,Returning
+PBI00531,10-Apr-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Mysuru,UPI,Returning
+PBI00614,10-Apr-2025,Chocolate,Cup,4,?70.00,?280.00,Bengaluru,UPI,Returning
+PBI00797,11-Apr-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Mysuru,Cash,Returning
+PBI00059,11-Apr-2025,Vanilla,Cup,4,?60.00,?240.00,Hyderabad,UPI,Returning
+PBI00982,11-Apr-2025,Chocolate,Cup,1,?70.00,?70.00,Pune,Card,New
+PBI00634,12-Apr-2025,Black Currant,Cone,1,?85.00,?85.00,Mumbai,UPI,New
+PBI00296,12-Apr-2025,Strawberry,Cup,4,?65.00,?260.00,Mysuru,Card,New
+PBI00425,12-Apr-2025,Tender Coconut,Cup,2,?90.00,?180.00,Kochi,UPI,Returning
+PBI00198,12-Apr-2025,Chocolate,Cup,1,?70.00,?70.00,Mumbai,UPI,Returning
+PBI00776,13-Apr-2025,Tender Coconut,Cup,2,?90.00,?180.00,Coimbatore,UPI,Returning
+PBI00001,13-Apr-2025,Butterscotch,Cone,5,?80.00,?400.00,Chennai,Card,Returning
+PBI00113,13-Apr-2025,Black Currant,Cone,3,?85.00,?255.00,Mysuru,UPI,Returning
+PBI00159,14-Apr-2025,Butterscotch,Cone,5,?80.00,?400.00,Mumbai,Card,Returning
+PBI00590,14-Apr-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Bengaluru,UPI,New
+PBI00150,14-Apr-2025,Strawberry,Cup,2,?65.00,?130.00,Pune,Card,Returning
+PBI00106,15-Apr-2025,Strawberry,Cup,1,?65.00,?65.00,Mumbai,UPI,Returning
+PBI00943,15-Apr-2025,Mango,Cone,1,?75.00,?75.00,Mumbai,Card,New
+PBI00799,16-Apr-2025,Mango,Cone,4,?75.00,?300.00,Chennai,Card,Returning
+PBI00713,16-Apr-2025,Mango,Cone,2,?75.00,?150.00,Bengaluru,UPI,New
+PBI00160,16-Apr-2025,Vanilla,Cup,3,?60.00,?180.00,Mysuru,UPI,New
+PBI00327,16-Apr-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Hyderabad,UPI,Returning
+PBI00473,17-Apr-2025,Chocolate,Cup,2,?70.00,?140.00,Mumbai,UPI,New
+PBI00304,17-Apr-2025,Cookies & Cream,Family Pack,5,?220.00,"?1,100.00",Mumbai,Card,New
+PBI00124,17-Apr-2025,Vanilla,Cup,2,?60.00,?120.00,Bengaluru,UPI,Returning
+PBI00809,17-Apr-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Kochi,UPI,Returning
+PBI00628,17-Apr-2025,Pistachio,Family Pack,2,?280.00,?560.00,Hyderabad,UPI,Returning
+PBI00779,18-Apr-2025,Butterscotch,Cone,4,?80.00,?320.00,Pune,UPI,Returning
+PBI00993,18-Apr-2025,Vanilla,Cup,5,?60.00,?300.00,Hyderabad,Cash,Returning
+PBI00963,18-Apr-2025,Chocolate,Cup,2,?70.00,?140.00,Hyderabad,Card,Returning
+PBI00024,18-Apr-2025,Butterscotch,Cone,5,?80.00,?400.00,Chennai,UPI,New
+PBI00209,18-Apr-2025,Chocolate,Cup,1,?70.00,?70.00,Mysuru,Wallet,New
+PBI00928,19-Apr-2025,Vanilla,Cup,3,?60.00,?180.00,Coimbatore,Cash,New
+PBI00640,19-Apr-2025,Strawberry,Cup,2,?65.00,?130.00,Bengaluru,Card,Returning
+PBI00463,19-Apr-2025,Vanilla,Cup,4,?60.00,?240.00,Kochi,Wallet,Returning
+PBI00707,20-Apr-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Coimbatore,UPI,New
+PBI00300,20-Apr-2025,Tender Coconut,Cup,4,?90.00,?360.00,Bengaluru,UPI,Returning
+PBI00878,20-Apr-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Bengaluru,Card,Returning
+PBI00835,21-Apr-2025,Vanilla,Cup,2,?60.00,?120.00,Mumbai,Card,Returning
+PBI00118,21-Apr-2025,Pistachio,Family Pack,2,?280.00,?560.00,Coimbatore,UPI,New
+PBI00762,21-Apr-2025,Vanilla,Cup,2,?60.00,?120.00,Kochi,Cash,Returning
+PBI00836,22-Apr-2025,Strawberry,Cup,2,?65.00,?130.00,Hyderabad,UPI,Returning
+PBI00712,22-Apr-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Kochi,Wallet,Returning
+PBI00042,22-Apr-2025,Pistachio,Family Pack,3,?280.00,?840.00,Mumbai,UPI,New
+PBI00695,22-Apr-2025,Vanilla,Cup,3,?60.00,?180.00,Chennai,UPI,Returning
+PBI00112,22-Apr-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Mumbai,Cash,Returning
+PBI00748,23-Apr-2025,Strawberry,Cup,1,?65.00,?65.00,Mumbai,UPI,Returning
+PBI00393,23-Apr-2025,Black Currant,Cone,2,?85.00,?170.00,Bengaluru,Card,Returning
+PBI00389,23-Apr-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Kochi,UPI,Returning
+PBI00601,23-Apr-2025,Mango,Cone,2,?75.00,?150.00,Chennai,UPI,Returning
+PBI00600,24-Apr-2025,Cookies & Cream,Family Pack,5,?220.00,"?1,100.00",Mysuru,UPI,New
+PBI00569,24-Apr-2025,Vanilla,Cup,1,?60.00,?60.00,Mumbai,Wallet,New
+PBI00347,26-Apr-2025,Strawberry,Cup,2,?65.00,?130.00,Hyderabad,Cash,New
+PBI00732,26-Apr-2025,Pistachio,Family Pack,2,?280.00,?560.00,Hyderabad,Cash,New
+PBI00847,26-Apr-2025,Black Currant,Cone,3,?85.00,?255.00,Coimbatore,Card,Returning
+PBI00480,26-Apr-2025,Belgian Chocolate,Family Pack,6,?250.00,"?1,500.00",Bengaluru,UPI,New
+PBI00980,27-Apr-2025,Chocolate,Cup,6,?70.00,?420.00,Coimbatore,Card,New
+PBI00388,27-Apr-2025,Butterscotch,Cone,2,?80.00,?160.00,Coimbatore,UPI,New
+PBI00375,28-Apr-2025,Strawberry,Cup,1,?65.00,?65.00,Pune,Card,Returning
+PBI00988,28-Apr-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Hyderabad,Card,Returning
+PBI00312,28-Apr-2025,Mango,Cone,5,?75.00,?375.00,Bengaluru,Card,Returning
+PBI00476,28-Apr-2025,Butterscotch,Cone,2,?80.00,?160.00,Coimbatore,UPI,New
+PBI00154,28-Apr-2025,Black Currant,Cone,2,?85.00,?170.00,Kochi,Card,New
+PBI00138,28-Apr-2025,Butterscotch,Cone,2,?80.00,?160.00,Bengaluru,Card,Returning
+PBI00365,29-Apr-2025,Chocolate,Cup,2,?70.00,?140.00,Hyderabad,UPI,Returning
+PBI00538,29-Apr-2025,Vanilla,Cup,2,?60.00,?120.00,Mysuru,Card,Returning
+PBI00128,29-Apr-2025,Mango,Cone,1,?75.00,?75.00,Kochi,UPI,New
+PBI00290,29-Apr-2025,Tender Coconut,Cup,2,?90.00,?180.00,Pune,Cash,Returning
+PBI00702,29-Apr-2025,Pistachio,Family Pack,2,?280.00,?560.00,Kochi,Card,New
+PBI00284,29-Apr-2025,Strawberry,Cup,2,?65.00,?130.00,Mumbai,UPI,New
+PBI00282,30-Apr-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Kochi,Cash,Returning
+PBI00443,01-May-2025,Strawberry,Cup,4,?65.00,?260.00,Pune,UPI,New
+PBI00313,01-May-2025,Tender Coconut,Cup,5,?90.00,?450.00,Coimbatore,Cash,New
+PBI00645,02-May-2025,Tender Coconut,Cup,3,?90.00,?270.00,Chennai,UPI,Returning
+PBI00002,02-May-2025,Strawberry,Cup,1,?65.00,?65.00,Chennai,Card,Returning
+PBI00771,02-May-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Mumbai,UPI,New
+PBI00191,02-May-2025,Chocolate,Cup,1,?70.00,?70.00,Chennai,UPI,New
+PBI00474,02-May-2025,Chocolate,Cup,2,?70.00,?140.00,Chennai,Card,Returning
+PBI00630,03-May-2025,Black Currant,Cone,2,?85.00,?170.00,Hyderabad,Cash,New
+PBI00484,04-May-2025,Mango,Cone,2,?75.00,?150.00,Pune,Cash,Returning
+PBI00129,06-May-2025,Pistachio,Family Pack,5,?280.00,"?1,400.00",Hyderabad,UPI,New
+PBI00973,06-May-2025,Vanilla,Cup,2,?60.00,?120.00,Chennai,UPI,New
+PBI00591,06-May-2025,Pistachio,Family Pack,2,?280.00,?560.00,Chennai,UPI,New
+PBI00479,06-May-2025,Vanilla,Cup,1,?60.00,?60.00,Coimbatore,Cash,New
+PBI00053,07-May-2025,Tender Coconut,Cup,4,?90.00,?360.00,Bengaluru,Card,New
+PBI00472,07-May-2025,Pistachio,Family Pack,3,?280.00,?840.00,Bengaluru,UPI,Returning
+PBI00063,07-May-2025,Pistachio,Family Pack,3,?280.00,?840.00,Bengaluru,UPI,New
+PBI00447,07-May-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Pune,Card,New
+PBI00788,07-May-2025,Pistachio,Family Pack,1,?280.00,?280.00,Chennai,Cash,New
+PBI00184,08-May-2025,Vanilla,Cup,2,?60.00,?120.00,Bengaluru,UPI,Returning
+PBI00376,08-May-2025,Mango,Cone,1,?75.00,?75.00,Mysuru,Cash,Returning
+PBI00045,08-May-2025,Vanilla,Cup,2,?60.00,?120.00,Chennai,UPI,New
+PBI00566,09-May-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Bengaluru,Cash,New
+PBI00396,09-May-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Pune,UPI,New
+PBI00037,09-May-2025,Pistachio,Family Pack,1,?280.00,?280.00,Kochi,Cash,Returning
+PBI00355,09-May-2025,Chocolate,Cup,2,?70.00,?140.00,Mumbai,UPI,Returning
+PBI00674,09-May-2025,Mango,Cone,3,?75.00,?225.00,Mumbai,Cash,Returning
+PBI00424,09-May-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Pune,Cash,New
+PBI00750,09-May-2025,Black Currant,Cone,1,?85.00,?85.00,Pune,Card,Returning
+PBI00917,10-May-2025,Pistachio,Family Pack,3,?280.00,?840.00,Kochi,Cash,Returning
+PBI00979,10-May-2025,Pistachio,Family Pack,1,?280.00,?280.00,Coimbatore,UPI,Returning
+PBI00426,11-May-2025,Vanilla,Cup,1,?60.00,?60.00,Hyderabad,Card,New
+PBI00722,11-May-2025,Black Currant,Cone,4,?85.00,?340.00,Pune,Cash,Returning
+PBI00946,12-May-2025,Butterscotch,Cone,1,?80.00,?80.00,Chennai,UPI,Returning
+PBI00382,12-May-2025,Butterscotch,Cone,3,?80.00,?240.00,Coimbatore,UPI,New
+PBI00692,13-May-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Kochi,Wallet,New
+PBI00427,13-May-2025,Strawberry,Cup,1,?65.00,?65.00,Mumbai,UPI,Returning
+PBI00545,13-May-2025,Belgian Chocolate,Family Pack,6,?250.00,"?1,500.00",Mysuru,Cash,Returning
+PBI00302,13-May-2025,Chocolate,Cup,2,?70.00,?140.00,Kochi,Cash,Returning
+PBI00438,14-May-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Mysuru,UPI,Returning
+PBI00613,14-May-2025,Tender Coconut,Cup,2,?90.00,?180.00,Coimbatore,Cash,New
+PBI00428,14-May-2025,Strawberry,Cup,4,?65.00,?260.00,Bengaluru,UPI,Returning
+PBI00505,15-May-2025,Strawberry,Cup,3,?65.00,?195.00,Bengaluru,Cash,New
+PBI00866,15-May-2025,Chocolate,Cup,2,?70.00,?140.00,Mumbai,Card,Returning
+PBI00658,16-May-2025,Black Currant,Cone,2,?85.00,?170.00,Kochi,Cash,Returning
+PBI00291,16-May-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Chennai,Card,Returning
+PBI00204,17-May-2025,Strawberry,Cup,5,?65.00,?325.00,Mysuru,UPI,Returning
+PBI00745,17-May-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Coimbatore,UPI,Returning
+PBI00144,17-May-2025,Chocolate,Cup,1,?70.00,?70.00,Chennai,Card,Returning
+PBI00841,17-May-2025,Butterscotch,Cone,3,?80.00,?240.00,Coimbatore,UPI,Returning
+PBI00629,17-May-2025,Chocolate,Cup,4,?70.00,?280.00,Mumbai,UPI,Returning
+PBI00141,18-May-2025,Chocolate,Cup,2,?70.00,?140.00,Mysuru,UPI,New
+PBI00536,18-May-2025,Strawberry,Cup,2,?65.00,?130.00,Kochi,UPI,Returning
+PBI00506,21-May-2025,Belgian Chocolate,Family Pack,5,?250.00,"?1,250.00",Hyderabad,Cash,Returning
+PBI00331,22-May-2025,Butterscotch,Cone,2,?80.00,?160.00,Mysuru,UPI,Returning
+PBI00901,22-May-2025,Chocolate,Cup,5,?70.00,?350.00,Kochi,Cash,New
+PBI00056,22-May-2025,Strawberry,Cup,2,?65.00,?130.00,Hyderabad,Cash,Returning
+PBI00403,23-May-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Mysuru,UPI,New
+PBI00097,23-May-2025,Vanilla,Cup,3,?60.00,?180.00,Pune,UPI,Returning
+PBI00654,24-May-2025,Pistachio,Family Pack,3,?280.00,?840.00,Bengaluru,Cash,Returning
+PBI00510,25-May-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Hyderabad,Card,New
+PBI00090,25-May-2025,Cookies & Cream,Family Pack,6,?220.00,"?1,320.00",Hyderabad,UPI,Returning
+PBI00319,26-May-2025,Strawberry,Cup,2,?65.00,?130.00,Mumbai,Card,Returning
+PBI00315,26-May-2025,Strawberry,Cup,3,?65.00,?195.00,Bengaluru,UPI,New
+PBI00777,26-May-2025,Chocolate,Cup,3,?70.00,?210.00,Mumbai,UPI,Returning
+PBI00187,26-May-2025,Mango,Cone,4,?75.00,?300.00,Bengaluru,UPI,Returning
+PBI00214,26-May-2025,Mango,Cone,1,?75.00,?75.00,Bengaluru,Card,New
+PBI00522,27-May-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Hyderabad,Cash,Returning
+PBI00495,27-May-2025,Tender Coconut,Cup,6,?90.00,?540.00,Hyderabad,Card,Returning
+PBI00462,27-May-2025,Vanilla,Cup,2,?60.00,?120.00,Chennai,UPI,Returning
+PBI00466,27-May-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Bengaluru,UPI,New
+PBI00598,27-May-2025,Tender Coconut,Cup,4,?90.00,?360.00,Kochi,UPI,New
+PBI00040,27-May-2025,Strawberry,Cup,4,?65.00,?260.00,Pune,Card,Returning
+PBI00806,27-May-2025,Tender Coconut,Cup,4,?90.00,?360.00,Coimbatore,Card,Returning
+PBI00360,28-May-2025,Mango,Cone,2,?75.00,?150.00,Kochi,UPI,New
+PBI00157,28-May-2025,Tender Coconut,Cup,2,?90.00,?180.00,Pune,UPI,Returning
+PBI00035,28-May-2025,Butterscotch,Cone,1,?80.00,?80.00,Chennai,Card,New
+PBI00391,28-May-2025,Black Currant,Cone,6,?85.00,?510.00,Hyderabad,UPI,Returning
+PBI00371,29-May-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Pune,Card,Returning
+PBI00739,29-May-2025,Strawberry,Cup,2,?65.00,?130.00,Coimbatore,Card,New
+PBI00163,29-May-2025,Pistachio,Family Pack,3,?280.00,?840.00,Mysuru,Card,New
+PBI00572,29-May-2025,Strawberry,Cup,2,?65.00,?130.00,Chennai,UPI,New
+PBI00133,30-May-2025,Mango,Cone,1,?75.00,?75.00,Kochi,Cash,Returning
+PBI00441,30-May-2025,Pistachio,Family Pack,2,?280.00,?560.00,Chennai,Card,Returning
+PBI00647,01-Jun-2025,Belgian Chocolate,Family Pack,6,?250.00,"?1,500.00",Bengaluru,UPI,Returning
+PBI00270,01-Jun-2025,Chocolate,Cup,4,?70.00,?280.00,Coimbatore,Cash,New
+PBI00166,01-Jun-2025,Pistachio,Family Pack,2,?280.00,?560.00,Pune,UPI,New
+PBI00003,01-Jun-2025,Strawberry,Cup,1,?65.00,?65.00,Mysuru,Card,Returning
+PBI00188,02-Jun-2025,Black Currant,Cone,4,?85.00,?340.00,Kochi,UPI,New
+PBI00540,02-Jun-2025,Vanilla,Cup,3,?60.00,?180.00,Kochi,UPI,New
+PBI00149,02-Jun-2025,Vanilla,Cup,5,?60.00,?300.00,Kochi,Cash,New
+PBI00637,02-Jun-2025,Mango,Cone,3,?75.00,?225.00,Mysuru,Card,Returning
+PBI00464,02-Jun-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Kochi,UPI,Returning
+PBI00455,02-Jun-2025,Chocolate,Cup,2,?70.00,?140.00,Hyderabad,Cash,Returning
+PBI00186,03-Jun-2025,Tender Coconut,Cup,5,?90.00,?450.00,Mysuru,UPI,New
+PBI00845,03-Jun-2025,Black Currant,Cone,3,?85.00,?255.00,Chennai,Card,Returning
+PBI00985,03-Jun-2025,Vanilla,Cup,2,?60.00,?120.00,Mumbai,UPI,Returning
+PBI00333,03-Jun-2025,Butterscotch,Cone,4,?80.00,?320.00,Pune,Card,Returning
+PBI00558,03-Jun-2025,Black Currant,Cone,1,?85.00,?85.00,Chennai,Card,New
+PBI00413,03-Jun-2025,Butterscotch,Cone,4,?80.00,?320.00,Pune,UPI,New
+PBI00691,04-Jun-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Coimbatore,Card,New
+PBI00120,04-Jun-2025,Chocolate,Cup,3,?70.00,?210.00,Chennai,UPI,New
+PBI00482,04-Jun-2025,Black Currant,Cone,5,?85.00,?425.00,Chennai,UPI,New
+PBI00882,04-Jun-2025,Pistachio,Family Pack,2,?280.00,?560.00,Hyderabad,Cash,New
+PBI00307,05-Jun-2025,Strawberry,Cup,3,?65.00,?195.00,Mysuru,Cash,Returning
+PBI00434,05-Jun-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Hyderabad,UPI,Returning
+PBI00729,05-Jun-2025,Pistachio,Family Pack,3,?280.00,?840.00,Kochi,Cash,Returning
+PBI00478,06-Jun-2025,Tender Coconut,Cup,3,?90.00,?270.00,Hyderabad,UPI,Returning
+PBI00607,06-Jun-2025,Tender Coconut,Cup,1,?90.00,?90.00,Pune,Cash,Returning
+PBI00014,06-Jun-2025,Vanilla,Cup,1,?60.00,?60.00,Bengaluru,Card,New
+PBI00152,06-Jun-2025,Black Currant,Cone,4,?85.00,?340.00,Mumbai,UPI,Returning
+PBI00775,08-Jun-2025,Pistachio,Family Pack,2,?280.00,?560.00,Mysuru,Card,Returning
+PBI00295,08-Jun-2025,Pistachio,Family Pack,1,?280.00,?280.00,Mysuru,UPI,New
+PBI00820,08-Jun-2025,Pistachio,Family Pack,6,?280.00,"?1,680.00",Mumbai,Card,Returning
+PBI00542,09-Jun-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Bengaluru,UPI,New
+PBI00256,09-Jun-2025,Black Currant,Cone,3,?85.00,?255.00,Hyderabad,UPI,Returning
+PBI00222,09-Jun-2025,Strawberry,Cup,1,?65.00,?65.00,Coimbatore,Card,New
+PBI00406,10-Jun-2025,Chocolate,Cup,3,?70.00,?210.00,Kochi,UPI,Returning
+PBI00051,10-Jun-2025,Strawberry,Cup,1,?65.00,?65.00,Bengaluru,UPI,Returning
+PBI00817,11-Jun-2025,Tender Coconut,Cup,3,?90.00,?270.00,Hyderabad,UPI,Returning
+PBI00011,11-Jun-2025,Tender Coconut,Cup,5,?90.00,?450.00,Pune,Card,New
+PBI00454,11-Jun-2025,Cookies & Cream,Family Pack,6,?220.00,"?1,320.00",Coimbatore,Cash,New
+PBI00504,12-Jun-2025,Strawberry,Cup,1,?65.00,?65.00,Mysuru,Card,New
+PBI00086,12-Jun-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Chennai,UPI,New
+PBI00431,12-Jun-2025,Butterscotch,Cone,5,?80.00,?400.00,Chennai,UPI,Returning
+PBI00507,13-Jun-2025,Strawberry,Cup,3,?65.00,?195.00,Coimbatore,UPI,Returning
+PBI00444,13-Jun-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Bengaluru,UPI,Returning
+PBI00492,13-Jun-2025,Black Currant,Cone,1,?85.00,?85.00,Coimbatore,Cash,Returning
+PBI00278,13-Jun-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Chennai,Card,Returning
+PBI00913,13-Jun-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Mumbai,UPI,Returning
+PBI00486,14-Jun-2025,Pistachio,Family Pack,3,?280.00,?840.00,Mysuru,UPI,New
+PBI00089,14-Jun-2025,Black Currant,Cone,6,?85.00,?510.00,Coimbatore,Card,Returning
+PBI00178,14-Jun-2025,Black Currant,Cone,1,?85.00,?85.00,Kochi,UPI,New
+PBI00926,15-Jun-2025,Strawberry,Cup,5,?65.00,?325.00,Mumbai,Cash,New
+PBI00088,17-Jun-2025,Tender Coconut,Cup,2,?90.00,?180.00,Chennai,Card,New
+PBI00622,17-Jun-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Kochi,UPI,Returning
+PBI00608,18-Jun-2025,Mango,Cone,1,?75.00,?75.00,Hyderabad,UPI,New
+PBI00408,18-Jun-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Bengaluru,Cash,New
+PBI00690,19-Jun-2025,Butterscotch,Cone,5,?80.00,?400.00,Pune,UPI,Returning
+PBI00539,19-Jun-2025,Pistachio,Family Pack,1,?280.00,?280.00,Pune,UPI,New
+PBI00880,20-Jun-2025,Black Currant,Cone,3,?85.00,?255.00,Chennai,UPI,Returning
+PBI00736,20-Jun-2025,Vanilla,Cup,1,?60.00,?60.00,Mysuru,Cash,Returning
+PBI00207,20-Jun-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Kochi,UPI,New
+PBI00930,21-Jun-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Chennai,Cash,Returning
+PBI00369,21-Jun-2025,Strawberry,Cup,5,?65.00,?325.00,Coimbatore,Wallet,Returning
+PBI00449,21-Jun-2025,Vanilla,Cup,3,?60.00,?180.00,Bengaluru,Card,Returning
+PBI00311,21-Jun-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Kochi,Wallet,Returning
+PBI00092,22-Jun-2025,Chocolate,Cup,2,?70.00,?140.00,Mysuru,Card,Returning
+PBI00892,22-Jun-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Kochi,Cash,Returning
+PBI00778,22-Jun-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Pune,Card,New
+PBI00265,22-Jun-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Mumbai,Cash,Returning
+PBI00823,22-Jun-2025,Butterscotch,Cone,3,?80.00,?240.00,Kochi,Cash,Returning
+PBI00509,22-Jun-2025,Chocolate,Cup,1,?70.00,?70.00,Chennai,Cash,New
+PBI00351,22-Jun-2025,Butterscotch,Cone,2,?80.00,?160.00,Bengaluru,Cash,Returning
+PBI00095,22-Jun-2025,Mango,Cone,1,?75.00,?75.00,Mumbai,Wallet,New
+PBI00550,23-Jun-2025,Chocolate,Cup,3,?70.00,?210.00,Mysuru,UPI,Returning
+PBI00259,23-Jun-2025,Tender Coconut,Cup,4,?90.00,?360.00,Mysuru,UPI,Returning
+PBI00006,24-Jun-2025,Strawberry,Cup,2,?65.00,?130.00,Hyderabad,Cash,New
+PBI00549,24-Jun-2025,Butterscotch,Cone,2,?80.00,?160.00,Pune,UPI,Returning
+PBI00525,24-Jun-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Chennai,Cash,Returning
+PBI00764,24-Jun-2025,Vanilla,Cup,2,?60.00,?120.00,Mysuru,UPI,Returning
+PBI00856,27-Jun-2025,Pistachio,Family Pack,1,?280.00,?280.00,Coimbatore,UPI,Returning
+PBI00672,27-Jun-2025,Strawberry,Cup,4,?65.00,?260.00,Mysuru,Wallet,Returning
+PBI00287,27-Jun-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Hyderabad,UPI,New
+PBI00285,28-Jun-2025,Tender Coconut,Cup,2,?90.00,?180.00,Mysuru,Wallet,New
+PBI00073,28-Jun-2025,Mango,Cone,3,?75.00,?225.00,Bengaluru,Wallet,Returning
+PBI00125,29-Jun-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Mysuru,Card,Returning
+PBI00733,29-Jun-2025,Vanilla,Cup,4,?60.00,?240.00,Bengaluru,Card,New
+PBI00070,29-Jun-2025,Tender Coconut,Cup,3,?90.00,?270.00,Mysuru,Cash,Returning
+PBI00811,30-Jun-2025,Tender Coconut,Cup,4,?90.00,?360.00,Mysuru,Card,New
+PBI00981,02-Jul-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Bengaluru,UPI,New
+PBI00496,02-Jul-2025,Tender Coconut,Cup,2,?90.00,?180.00,Chennai,UPI,Returning
+PBI00116,03-Jul-2025,Vanilla,Cup,2,?60.00,?120.00,Hyderabad,UPI,New
+PBI00155,03-Jul-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Kochi,UPI,Returning
+PBI00494,03-Jul-2025,Butterscotch,Cone,2,?80.00,?160.00,Mysuru,Card,New
+PBI00869,04-Jul-2025,Mango,Cone,2,?75.00,?150.00,Coimbatore,Card,New
+PBI00968,04-Jul-2025,Mango,Cone,1,?75.00,?75.00,Kochi,Card,Returning
+PBI00524,05-Jul-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Bengaluru,Card,Returning
+PBI00996,06-Jul-2025,Strawberry,Cup,2,?65.00,?130.00,Coimbatore,Card,Returning
+PBI00030,06-Jul-2025,Vanilla,Cup,6,?60.00,?360.00,Hyderabad,UPI,New
+PBI00721,06-Jul-2025,Black Currant,Cone,1,?85.00,?85.00,Coimbatore,UPI,New
+PBI00683,06-Jul-2025,Mango,Cone,4,?75.00,?300.00,Chennai,UPI,New
+PBI00793,07-Jul-2025,Butterscotch,Cone,6,?80.00,?480.00,Mysuru,UPI,Returning
+PBI00879,07-Jul-2025,Tender Coconut,Cup,4,?90.00,?360.00,Pune,UPI,New
+PBI00501,08-Jul-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Coimbatore,Card,New
+PBI00065,08-Jul-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Mumbai,Cash,Returning
+PBI00458,09-Jul-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Hyderabad,UPI,Returning
+PBI00830,09-Jul-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Mumbai,Wallet,Returning
+PBI00903,09-Jul-2025,Vanilla,Cup,1,?60.00,?60.00,Mumbai,Cash,New
+PBI00231,10-Jul-2025,Black Currant,Cone,1,?85.00,?85.00,Mumbai,Card,Returning
+PBI00004,11-Jul-2025,Mango,Cone,3,?75.00,?225.00,Mysuru,Cash,Returning
+PBI00711,11-Jul-2025,Black Currant,Cone,4,?85.00,?340.00,Coimbatore,UPI,Returning
+PBI00962,11-Jul-2025,Vanilla,Cup,4,?60.00,?240.00,Kochi,Wallet,Returning
+PBI00938,11-Jul-2025,Pistachio,Family Pack,1,?280.00,?280.00,Coimbatore,UPI,Returning
+PBI00412,11-Jul-2025,Strawberry,Cup,4,?65.00,?260.00,Coimbatore,UPI,Returning
+PBI00078,11-Jul-2025,Strawberry,Cup,6,?65.00,?390.00,Coimbatore,UPI,New
+PBI00597,12-Jul-2025,Mango,Cone,3,?75.00,?225.00,Pune,UPI,Returning
+PBI00952,12-Jul-2025,Butterscotch,Cone,6,?80.00,?480.00,Hyderabad,Card,New
+PBI00043,13-Jul-2025,Black Currant,Cone,2,?85.00,?170.00,Mumbai,UPI,Returning
+PBI00137,13-Jul-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Mumbai,Card,New
+PBI00503,13-Jul-2025,Pistachio,Family Pack,2,?280.00,?560.00,Coimbatore,Cash,Returning
+PBI00181,14-Jul-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Hyderabad,Cash,Returning
+PBI00918,14-Jul-2025,Tender Coconut,Cup,1,?90.00,?90.00,Chennai,Cash,Returning
+PBI00951,15-Jul-2025,Strawberry,Cup,4,?65.00,?260.00,Mysuru,Wallet,Returning
+PBI00060,15-Jul-2025,Black Currant,Cone,1,?85.00,?85.00,Hyderabad,UPI,Returning
+PBI00076,15-Jul-2025,Tender Coconut,Cup,3,?90.00,?270.00,Mumbai,Card,New
+PBI00107,16-Jul-2025,Mango,Cone,6,?75.00,?450.00,Mumbai,Cash,Returning
+PBI00686,16-Jul-2025,Mango,Cone,2,?75.00,?150.00,Chennai,Cash,Returning
+PBI00201,17-Jul-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Bengaluru,Cash,Returning
+PBI00954,17-Jul-2025,Butterscotch,Cone,4,?80.00,?320.00,Pune,Wallet,Returning
+PBI00032,17-Jul-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Chennai,UPI,New
+PBI00216,17-Jul-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Pune,Cash,Returning
+PBI00960,17-Jul-2025,Mango,Cone,1,?75.00,?75.00,Bengaluru,UPI,Returning
+PBI00827,18-Jul-2025,Vanilla,Cup,4,?60.00,?240.00,Kochi,Cash,New
+PBI00036,18-Jul-2025,Butterscotch,Cone,5,?80.00,?400.00,Coimbatore,UPI,Returning
+PBI00840,19-Jul-2025,Tender Coconut,Cup,2,?90.00,?180.00,Chennai,UPI,Returning
+PBI00357,19-Jul-2025,Vanilla,Cup,3,?60.00,?180.00,Hyderabad,UPI,Returning
+PBI00990,19-Jul-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Coimbatore,Cash,Returning
+PBI00831,20-Jul-2025,Black Currant,Cone,4,?85.00,?340.00,Kochi,UPI,Returning
+PBI00818,20-Jul-2025,Tender Coconut,Cup,1,?90.00,?90.00,Mysuru,Card,Returning
+PBI00101,20-Jul-2025,Vanilla,Cup,2,?60.00,?120.00,Mumbai,Cash,New
+PBI00108,21-Jul-2025,Tender Coconut,Cup,2,?90.00,?180.00,Mumbai,UPI,New
+PBI00497,22-Jul-2025,Pistachio,Family Pack,2,?280.00,?560.00,Bengaluru,Card,Returning
+PBI00624,22-Jul-2025,Chocolate,Cup,3,?70.00,?210.00,Mysuru,Cash,Returning
+PBI00305,22-Jul-2025,Strawberry,Cup,1,?65.00,?65.00,Mumbai,UPI,New
+PBI00372,22-Jul-2025,Black Currant,Cone,4,?85.00,?340.00,Bengaluru,Card,New
+PBI00977,22-Jul-2025,Tender Coconut,Cup,3,?90.00,?270.00,Coimbatore,UPI,Returning
+PBI00837,23-Jul-2025,Butterscotch,Cone,3,?80.00,?240.00,Bengaluru,Card,Returning
+PBI00609,23-Jul-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Mysuru,Cash,Returning
+PBI00974,23-Jul-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Coimbatore,UPI,Returning
+PBI00068,23-Jul-2025,Tender Coconut,Cup,4,?90.00,?360.00,Mumbai,UPI,New
+PBI00759,24-Jul-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Mumbai,UPI,Returning
+PBI00253,24-Jul-2025,Vanilla,Cup,1,?60.00,?60.00,Mysuru,Cash,Returning
+PBI00544,24-Jul-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Hyderabad,Wallet,Returning
+PBI00632,24-Jul-2025,Butterscotch,Cone,3,?80.00,?240.00,Kochi,UPI,Returning
+PBI00400,24-Jul-2025,Black Currant,Cone,1,?85.00,?85.00,Mumbai,Card,New
+PBI00650,24-Jul-2025,Vanilla,Cup,2,?60.00,?120.00,Mumbai,UPI,New
+PBI00584,25-Jul-2025,Pistachio,Family Pack,2,?280.00,?560.00,Chennai,Wallet,Returning
+PBI00934,25-Jul-2025,Chocolate,Cup,1,?70.00,?70.00,Pune,UPI,Returning
+PBI00826,25-Jul-2025,Black Currant,Cone,3,?85.00,?255.00,Bengaluru,Cash,Returning
+PBI00268,26-Jul-2025,Vanilla,Cup,4,?60.00,?240.00,Bengaluru,Card,Returning
+PBI00325,28-Jul-2025,Strawberry,Cup,3,?65.00,?195.00,Pune,UPI,Returning
+PBI00975,28-Jul-2025,Chocolate,Cup,2,?70.00,?140.00,Kochi,UPI,Returning
+PBI00699,28-Jul-2025,Butterscotch,Cone,5,?80.00,?400.00,Coimbatore,Cash,Returning
+PBI00666,28-Jul-2025,Strawberry,Cup,3,?65.00,?195.00,Coimbatore,Card,Returning
+PBI00553,29-Jul-2025,Tender Coconut,Cup,1,?90.00,?90.00,Kochi,UPI,New
+PBI00744,29-Jul-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Hyderabad,UPI,New
+PBI00239,29-Jul-2025,Chocolate,Cup,6,?70.00,?420.00,Kochi,Wallet,Returning
+PBI00527,30-Jul-2025,Mango,Cone,1,?75.00,?75.00,Mumbai,Cash,Returning
+PBI00361,30-Jul-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Chennai,UPI,New
+PBI00170,30-Jul-2025,Vanilla,Cup,1,?60.00,?60.00,Pune,Card,Returning
+PBI00992,31-Jul-2025,Strawberry,Cup,6,?65.00,?390.00,Mumbai,UPI,Returning
+PBI00146,01-Aug-2025,Mango,Cone,4,?75.00,?300.00,Chennai,Cash,Returning
+PBI00520,02-Aug-2025,Black Currant,Cone,5,?85.00,?425.00,Coimbatore,Card,New
+PBI00694,02-Aug-2025,Chocolate,Cup,3,?70.00,?210.00,Mumbai,Card,New
+PBI00018,02-Aug-2025,Strawberry,Cup,2,?65.00,?130.00,Mumbai,Wallet,Returning
+PBI00919,02-Aug-2025,Strawberry,Cup,2,?65.00,?130.00,Pune,Card,Returning
+PBI00252,02-Aug-2025,Black Currant,Cone,2,?85.00,?170.00,Mysuru,Card,New
+PBI00888,02-Aug-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Chennai,UPI,Returning
+PBI00924,03-Aug-2025,Black Currant,Cone,3,?85.00,?255.00,Bengaluru,UPI,Returning
+PBI00871,03-Aug-2025,Mango,Cone,4,?75.00,?300.00,Coimbatore,Card,Returning
+PBI00668,03-Aug-2025,Strawberry,Cup,2,?65.00,?130.00,Mysuru,Card,Returning
+PBI00012,03-Aug-2025,Pistachio,Family Pack,6,?280.00,"?1,680.00",Mumbai,UPI,New
+PBI00512,03-Aug-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Chennai,UPI,Returning
+PBI00605,03-Aug-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Pune,Cash,Returning
+PBI00450,04-Aug-2025,Vanilla,Cup,1,?60.00,?60.00,Kochi,UPI,New
+PBI00563,04-Aug-2025,Tender Coconut,Cup,2,?90.00,?180.00,Mysuru,Cash,Returning
+PBI00200,04-Aug-2025,Strawberry,Cup,3,?65.00,?195.00,Mumbai,Card,Returning
+PBI00822,04-Aug-2025,Chocolate,Cup,5,?70.00,?350.00,Hyderabad,UPI,Returning
+PBI00824,05-Aug-2025,Vanilla,Cup,4,?60.00,?240.00,Hyderabad,Card,New
+PBI00077,05-Aug-2025,Mango,Cone,6,?75.00,?450.00,Hyderabad,UPI,Returning
+PBI00286,05-Aug-2025,Chocolate,Cup,6,?70.00,?420.00,Kochi,UPI,Returning
+PBI00716,06-Aug-2025,Mango,Cone,2,?75.00,?150.00,Coimbatore,Cash,Returning
+PBI00379,07-Aug-2025,Chocolate,Cup,2,?70.00,?140.00,Mumbai,Cash,Returning
+PBI00832,07-Aug-2025,Pistachio,Family Pack,2,?280.00,?560.00,Bengaluru,UPI,New
+PBI00611,07-Aug-2025,Black Currant,Cone,1,?85.00,?85.00,Bengaluru,UPI,Returning
+PBI00659,08-Aug-2025,Butterscotch,Cone,3,?80.00,?240.00,Mumbai,UPI,Returning
+PBI00049,08-Aug-2025,Mango,Cone,5,?75.00,?375.00,Hyderabad,UPI,Returning
+PBI00067,08-Aug-2025,Mango,Cone,1,?75.00,?75.00,Pune,Card,Returning
+PBI00363,08-Aug-2025,Vanilla,Cup,2,?60.00,?120.00,Coimbatore,UPI,Returning
+PBI00182,10-Aug-2025,Pistachio,Family Pack,2,?280.00,?560.00,Hyderabad,UPI,Returning
+PBI00172,10-Aug-2025,Black Currant,Cone,4,?85.00,?340.00,Hyderabad,UPI,Returning
+PBI00671,10-Aug-2025,Tender Coconut,Cup,2,?90.00,?180.00,Kochi,Cash,Returning
+PBI00069,10-Aug-2025,Mango,Cone,2,?75.00,?150.00,Mysuru,Card,Returning
+PBI00370,10-Aug-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Hyderabad,Card,New
+PBI00205,11-Aug-2025,Butterscotch,Cone,4,?80.00,?320.00,Mysuru,Cash,Returning
+PBI00916,11-Aug-2025,Pistachio,Family Pack,1,?280.00,?280.00,Hyderabad,UPI,New
+PBI00870,12-Aug-2025,Strawberry,Cup,3,?65.00,?195.00,Bengaluru,UPI,Returning
+PBI00234,12-Aug-2025,Vanilla,Cup,3,?60.00,?180.00,Coimbatore,UPI,Returning
+PBI00972,12-Aug-2025,Black Currant,Cone,2,?85.00,?170.00,Kochi,Card,Returning
+PBI00236,12-Aug-2025,Chocolate,Cup,2,?70.00,?140.00,Hyderabad,UPI,Returning
+PBI00895,13-Aug-2025,Mango,Cone,2,?75.00,?150.00,Kochi,UPI,New
+PBI00027,13-Aug-2025,Strawberry,Cup,2,?65.00,?130.00,Coimbatore,Card,New
+PBI00031,13-Aug-2025,Vanilla,Cup,1,?60.00,?60.00,Mysuru,Cash,Returning
+PBI00217,14-Aug-2025,Pistachio,Family Pack,3,?280.00,?840.00,Hyderabad,UPI,Returning
+PBI00132,14-Aug-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Pune,Cash,New
+PBI00047,14-Aug-2025,Mango,Cone,2,?75.00,?150.00,Hyderabad,Cash,Returning
+PBI00734,15-Aug-2025,Chocolate,Cup,1,?70.00,?70.00,Coimbatore,UPI,Returning
+PBI00096,15-Aug-2025,Strawberry,Cup,6,?65.00,?390.00,Mysuru,UPI,New
+PBI00240,15-Aug-2025,Butterscotch,Cone,4,?80.00,?320.00,Kochi,UPI,Returning
+PBI00135,17-Aug-2025,Butterscotch,Cone,6,?80.00,?480.00,Pune,UPI,Returning
+PBI00349,18-Aug-2025,Mango,Cone,4,?75.00,?300.00,Mysuru,UPI,Returning
+PBI00843,18-Aug-2025,Vanilla,Cup,3,?60.00,?180.00,Bengaluru,Wallet,Returning
+PBI00383,18-Aug-2025,Mango,Cone,1,?75.00,?75.00,Kochi,UPI,Returning
+PBI00025,19-Aug-2025,Vanilla,Cup,2,?60.00,?120.00,Chennai,UPI,Returning
+PBI00703,19-Aug-2025,Mango,Cone,6,?75.00,?450.00,Bengaluru,Cash,Returning
+PBI00016,19-Aug-2025,Tender Coconut,Cup,1,?90.00,?90.00,Kochi,Card,Returning
+PBI00330,19-Aug-2025,Vanilla,Cup,3,?60.00,?180.00,Hyderabad,Card,Returning
+PBI00356,20-Aug-2025,Mango,Cone,4,?75.00,?300.00,Kochi,Cash,Returning
+PBI00922,20-Aug-2025,Strawberry,Cup,1,?65.00,?65.00,Hyderabad,Cash,Returning
+PBI00082,21-Aug-2025,Strawberry,Cup,1,?65.00,?65.00,Kochi,Wallet,Returning
+PBI00130,21-Aug-2025,Chocolate,Cup,1,?70.00,?70.00,Kochi,Card,Returning
+PBI00026,21-Aug-2025,Strawberry,Cup,1,?65.00,?65.00,Coimbatore,Cash,Returning
+PBI00380,22-Aug-2025,Tender Coconut,Cup,4,?90.00,?360.00,Hyderabad,Card,New
+PBI00663,23-Aug-2025,Chocolate,Cup,3,?70.00,?210.00,Bengaluru,UPI,Returning
+PBI00212,24-Aug-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Bengaluru,UPI,Returning
+PBI00131,24-Aug-2025,Strawberry,Cup,2,?65.00,?130.00,Mumbai,UPI,Returning
+PBI00022,25-Aug-2025,Butterscotch,Cone,5,?80.00,?400.00,Kochi,UPI,New
+PBI00571,25-Aug-2025,Pistachio,Family Pack,5,?280.00,"?1,400.00",Mumbai,Card,Returning
+PBI00757,25-Aug-2025,Black Currant,Cone,1,?85.00,?85.00,Bengaluru,Card,Returning
+PBI00185,25-Aug-2025,Pistachio,Family Pack,2,?280.00,?560.00,Pune,Cash,Returning
+PBI00229,25-Aug-2025,Vanilla,Cup,4,?60.00,?240.00,Chennai,Card,New
+PBI00046,26-Aug-2025,Black Currant,Cone,6,?85.00,?510.00,Chennai,Card,Returning
+PBI00127,26-Aug-2025,Chocolate,Cup,2,?70.00,?140.00,Chennai,UPI,New
+PBI00770,27-Aug-2025,Strawberry,Cup,1,?65.00,?65.00,Chennai,UPI,Returning
+PBI00773,27-Aug-2025,Butterscotch,Cone,3,?80.00,?240.00,Coimbatore,Card,New
+PBI00034,28-Aug-2025,Vanilla,Cup,1,?60.00,?60.00,Chennai,UPI,New
+PBI00221,29-Aug-2025,Tender Coconut,Cup,2,?90.00,?180.00,Mysuru,Cash,New
+PBI00021,29-Aug-2025,Butterscotch,Cone,3,?80.00,?240.00,Hyderabad,Card,New
+PBI00257,30-Aug-2025,Vanilla,Cup,2,?60.00,?120.00,Bengaluru,Card,New
+PBI00272,31-Aug-2025,Strawberry,Cup,2,?65.00,?130.00,Mumbai,UPI,Returning
+PBI00195,01-Sep-2025,Vanilla,Cup,2,?60.00,?120.00,Mumbai,UPI,Returning
+PBI00857,01-Sep-2025,Pistachio,Family Pack,2,?280.00,?560.00,Hyderabad,Card,Returning
+PBI00459,02-Sep-2025,Vanilla,Cup,1,?60.00,?60.00,Mysuru,UPI,Returning
+PBI00816,03-Sep-2025,Black Currant,Cone,1,?85.00,?85.00,Mysuru,UPI,Returning
+PBI00864,03-Sep-2025,Mango,Cone,1,?75.00,?75.00,Mumbai,UPI,New
+PBI00423,03-Sep-2025,Strawberry,Cup,5,?65.00,?325.00,Hyderabad,Card,New
+PBI00899,03-Sep-2025,Mango,Cone,1,?75.00,?75.00,Hyderabad,Cash,New
+PBI00054,03-Sep-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Kochi,UPI,New
+PBI00929,03-Sep-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Bengaluru,UPI,Returning
+PBI00761,04-Sep-2025,Butterscotch,Cone,1,?80.00,?80.00,Bengaluru,UPI,New
+PBI00723,04-Sep-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Pune,UPI,Returning
+PBI00935,04-Sep-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Pune,Card,New
+PBI00551,05-Sep-2025,Black Currant,Cone,2,?85.00,?170.00,Pune,Cash,New
+PBI00329,05-Sep-2025,Vanilla,Cup,4,?60.00,?240.00,Mumbai,UPI,New
+PBI00787,05-Sep-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Mysuru,UPI,Returning
+PBI00883,06-Sep-2025,Chocolate,Cup,1,?70.00,?70.00,Mysuru,Cash,Returning
+PBI00886,06-Sep-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Chennai,UPI,Returning
+PBI00769,06-Sep-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Kochi,Cash,Returning
+PBI00580,06-Sep-2025,Black Currant,Cone,2,?85.00,?170.00,Bengaluru,Wallet,New
+PBI00785,08-Sep-2025,Pistachio,Family Pack,1,?280.00,?280.00,Mysuru,Cash,New
+PBI00390,08-Sep-2025,Pistachio,Family Pack,5,?280.00,"?1,400.00",Mumbai,UPI,Returning
+PBI00945,08-Sep-2025,Vanilla,Cup,3,?60.00,?180.00,Bengaluru,UPI,Returning
+PBI00858,08-Sep-2025,Butterscotch,Cone,3,?80.00,?240.00,Kochi,Card,Returning
+PBI00353,09-Sep-2025,Chocolate,Cup,2,?70.00,?140.00,Bengaluru,Cash,Returning
+PBI00933,10-Sep-2025,Vanilla,Cup,2,?60.00,?120.00,Hyderabad,UPI,Returning
+PBI00587,11-Sep-2025,Pistachio,Family Pack,2,?280.00,?560.00,Coimbatore,UPI,New
+PBI00386,11-Sep-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Mysuru,Cash,New
+PBI00153,11-Sep-2025,Butterscotch,Cone,3,?80.00,?240.00,Mysuru,Cash,Returning
+PBI00724,13-Sep-2025,Vanilla,Cup,3,?60.00,?180.00,Mumbai,Card,New
+PBI00677,14-Sep-2025,Mango,Cone,2,?75.00,?150.00,Pune,UPI,Returning
+PBI00171,14-Sep-2025,Strawberry,Cup,2,?65.00,?130.00,Mysuru,Cash,Returning
+PBI00246,14-Sep-2025,Tender Coconut,Cup,5,?90.00,?450.00,Kochi,Card,New
+PBI00680,15-Sep-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Pune,Card,Returning
+PBI00332,15-Sep-2025,Pistachio,Family Pack,3,?280.00,?840.00,Chennai,Card,New
+PBI00373,15-Sep-2025,Mango,Cone,3,?75.00,?225.00,Chennai,Wallet,Returning
+PBI00421,16-Sep-2025,Chocolate,Cup,1,?70.00,?70.00,Pune,UPI,New
+PBI00508,17-Sep-2025,Black Currant,Cone,2,?85.00,?170.00,Coimbatore,UPI,Returning
+PBI00384,17-Sep-2025,Pistachio,Family Pack,2,?280.00,?560.00,Bengaluru,Cash,Returning
+PBI00220,18-Sep-2025,Black Currant,Cone,6,?85.00,?510.00,Bengaluru,Cash,Returning
+PBI00792,19-Sep-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Kochi,UPI,Returning
+PBI00117,19-Sep-2025,Mango,Cone,2,?75.00,?150.00,Pune,Cash,New
+PBI00345,20-Sep-2025,Vanilla,Cup,2,?60.00,?120.00,Kochi,UPI,New
+PBI00038,20-Sep-2025,Tender Coconut,Cup,6,?90.00,?540.00,Hyderabad,Cash,New
+PBI00177,21-Sep-2025,Chocolate,Cup,4,?70.00,?280.00,Coimbatore,Card,Returning
+PBI00289,21-Sep-2025,Black Currant,Cone,4,?85.00,?340.00,Pune,UPI,Returning
+PBI00075,21-Sep-2025,Tender Coconut,Cup,3,?90.00,?270.00,Pune,Card,New
+PBI00009,21-Sep-2025,Strawberry,Cup,5,?65.00,?325.00,Hyderabad,UPI,Returning
+PBI00460,22-Sep-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Bengaluru,Card,Returning
+PBI00343,23-Sep-2025,Pistachio,Family Pack,1,?280.00,?280.00,Chennai,Card,Returning
+PBI00842,24-Sep-2025,Tender Coconut,Cup,2,?90.00,?180.00,Chennai,UPI,Returning
+PBI00255,24-Sep-2025,Black Currant,Cone,3,?85.00,?255.00,Bengaluru,UPI,Returning
+PBI00029,25-Sep-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Bengaluru,UPI,Returning
+PBI00860,25-Sep-2025,Butterscotch,Cone,4,?80.00,?320.00,Mumbai,UPI,Returning
+PBI00731,26-Sep-2025,Mango,Cone,4,?75.00,?300.00,Coimbatore,UPI,Returning
+PBI00210,26-Sep-2025,Chocolate,Cup,5,?70.00,?350.00,Chennai,UPI,New
+PBI00366,26-Sep-2025,Mango,Cone,5,?75.00,?375.00,Coimbatore,Card,Returning
+PBI00720,27-Sep-2025,Black Currant,Cone,1,?85.00,?85.00,Kochi,Card,Returning
+PBI00399,27-Sep-2025,Belgian Chocolate,Family Pack,6,?250.00,"?1,500.00",Coimbatore,Card,Returning
+PBI00620,28-Sep-2025,Butterscotch,Cone,2,?80.00,?160.00,Bengaluru,UPI,Returning
+PBI00976,28-Sep-2025,Pistachio,Family Pack,3,?280.00,?840.00,Pune,UPI,Returning
+PBI00865,28-Sep-2025,Chocolate,Cup,3,?70.00,?210.00,Mumbai,UPI,New
+PBI00872,28-Sep-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Kochi,UPI,Returning
+PBI00791,29-Sep-2025,Vanilla,Cup,1,?60.00,?60.00,Chennai,UPI,Returning
+PBI00997,29-Sep-2025,Strawberry,Cup,2,?65.00,?130.00,Mumbai,Cash,Returning
+PBI00923,30-Sep-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Mysuru,UPI,Returning
+PBI00941,30-Sep-2025,Tender Coconut,Cup,1,?90.00,?90.00,Hyderabad,Cash,New
+PBI00490,30-Sep-2025,Strawberry,Cup,5,?65.00,?325.00,Coimbatore,UPI,Returning
+PBI00740,30-Sep-2025,Black Currant,Cone,3,?85.00,?255.00,Pune,UPI,Returning
+PBI00727,30-Sep-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Mysuru,Card,Returning
+PBI00251,30-Sep-2025,Butterscotch,Cone,2,?80.00,?160.00,Pune,UPI,New
+PBI00559,30-Sep-2025,Mango,Cone,5,?75.00,?375.00,Mysuru,Card,New
+PBI00568,01-Oct-2025,Butterscotch,Cone,2,?80.00,?160.00,Mumbai,UPI,Returning
+PBI00491,02-Oct-2025,Mango,Cone,3,?75.00,?225.00,Coimbatore,UPI,Returning
+PBI00062,02-Oct-2025,Tender Coconut,Cup,1,?90.00,?90.00,Mumbai,UPI,New
+PBI00986,02-Oct-2025,Vanilla,Cup,2,?60.00,?120.00,Hyderabad,Card,New
+PBI00838,02-Oct-2025,Black Currant,Cone,1,?85.00,?85.00,Chennai,UPI,New
+PBI00091,02-Oct-2025,Black Currant,Cone,3,?85.00,?255.00,Mysuru,Card,New
+PBI00280,03-Oct-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Bengaluru,UPI,New
+PBI00877,05-Oct-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Hyderabad,UPI,Returning
+PBI00546,05-Oct-2025,Pistachio,Family Pack,1,?280.00,?280.00,Mysuru,UPI,New
+PBI00564,05-Oct-2025,Mango,Cone,1,?75.00,?75.00,Mumbai,Cash,Returning
+PBI00710,05-Oct-2025,Chocolate,Cup,4,?70.00,?280.00,Chennai,Cash,Returning
+PBI00237,05-Oct-2025,Butterscotch,Cone,1,?80.00,?80.00,Hyderabad,UPI,New
+PBI00574,06-Oct-2025,Tender Coconut,Cup,5,?90.00,?450.00,Mysuru,UPI,Returning
+PBI00432,06-Oct-2025,Black Currant,Cone,3,?85.00,?255.00,Hyderabad,UPI,Returning
+PBI00579,06-Oct-2025,Mango,Cone,2,?75.00,?150.00,Mumbai,Card,New
+PBI00320,07-Oct-2025,Strawberry,Cup,3,?65.00,?195.00,Pune,Cash,New
+PBI00606,07-Oct-2025,Chocolate,Cup,5,?70.00,?350.00,Bengaluru,Wallet,New
+PBI00489,07-Oct-2025,Strawberry,Cup,1,?65.00,?65.00,Mysuru,Cash,Returning
+PBI00800,08-Oct-2025,Black Currant,Cone,2,?85.00,?170.00,Mysuru,UPI,Returning
+PBI00247,08-Oct-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Kochi,UPI,Returning
+PBI00105,09-Oct-2025,Pistachio,Family Pack,6,?280.00,"?1,680.00",Chennai,Cash,New
+PBI00203,09-Oct-2025,Mango,Cone,2,?75.00,?150.00,Kochi,UPI,Returning
+PBI00651,09-Oct-2025,Vanilla,Cup,1,?60.00,?60.00,Mumbai,Card,Returning
+PBI00192,09-Oct-2025,Mango,Cone,4,?75.00,?300.00,Chennai,UPI,Returning
+PBI00619,10-Oct-2025,Black Currant,Cone,2,?85.00,?170.00,Hyderabad,Card,Returning
+PBI00813,10-Oct-2025,Vanilla,Cup,5,?60.00,?300.00,Bengaluru,Cash,Returning
+PBI00828,10-Oct-2025,Butterscotch,Cone,3,?80.00,?240.00,Coimbatore,Card,New
+PBI00577,10-Oct-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Hyderabad,Cash,Returning
+PBI00947,11-Oct-2025,Tender Coconut,Cup,1,?90.00,?90.00,Hyderabad,Card,New
+PBI00442,11-Oct-2025,Butterscotch,Cone,6,?80.00,?480.00,Pune,Card,New
+PBI00281,11-Oct-2025,Pistachio,Family Pack,3,?280.00,?840.00,Kochi,Cash,Returning
+PBI00642,12-Oct-2025,Mango,Cone,2,?75.00,?150.00,Coimbatore,Cash,New
+PBI00242,12-Oct-2025,Butterscotch,Cone,2,?80.00,?160.00,Mumbai,Card,Returning
+PBI00167,12-Oct-2025,Black Currant,Cone,1,?85.00,?85.00,Mysuru,Cash,New
+PBI00485,12-Oct-2025,Butterscotch,Cone,1,?80.00,?80.00,Coimbatore,UPI,Returning
+PBI00243,12-Oct-2025,Butterscotch,Cone,4,?80.00,?320.00,Kochi,Cash,Returning
+PBI00114,13-Oct-2025,Strawberry,Cup,5,?65.00,?325.00,Hyderabad,Cash,Returning
+PBI00730,13-Oct-2025,Cookies & Cream,Family Pack,5,?220.00,"?1,100.00",Mysuru,UPI,Returning
+PBI00430,13-Oct-2025,Tender Coconut,Cup,1,?90.00,?90.00,Hyderabad,Card,New
+PBI00148,15-Oct-2025,Strawberry,Cup,3,?65.00,?195.00,Bengaluru,Card,Returning
+PBI00104,16-Oct-2025,Black Currant,Cone,4,?85.00,?340.00,Coimbatore,Wallet,New
+PBI00433,16-Oct-2025,Butterscotch,Cone,3,?80.00,?240.00,Mysuru,UPI,Returning
+PBI00044,16-Oct-2025,Mango,Cone,1,?75.00,?75.00,Coimbatore,Cash,Returning
+PBI00407,16-Oct-2025,Vanilla,Cup,6,?60.00,?360.00,Mumbai,Card,Returning
+PBI00292,16-Oct-2025,Vanilla,Cup,1,?60.00,?60.00,Coimbatore,Card,Returning
+PBI00064,17-Oct-2025,Black Currant,Cone,3,?85.00,?255.00,Coimbatore,Card,Returning
+PBI00518,17-Oct-2025,Chocolate,Cup,4,?70.00,?280.00,Kochi,UPI,Returning
+PBI00746,17-Oct-2025,Strawberry,Cup,1,?65.00,?65.00,Pune,UPI,Returning
+PBI00948,17-Oct-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Coimbatore,UPI,Returning
+PBI00457,18-Oct-2025,Butterscotch,Cone,1,?80.00,?80.00,Mumbai,Cash,Returning
+PBI00164,18-Oct-2025,Butterscotch,Cone,2,?80.00,?160.00,Chennai,Card,Returning
+PBI00684,18-Oct-2025,Black Currant,Cone,1,?85.00,?85.00,Pune,Card,Returning
+PBI00532,19-Oct-2025,Chocolate,Cup,3,?70.00,?210.00,Pune,Cash,Returning
+PBI00741,20-Oct-2025,Strawberry,Cup,2,?65.00,?130.00,Pune,UPI,New
+PBI00706,20-Oct-2025,Pistachio,Family Pack,6,?280.00,"?1,680.00",Coimbatore,UPI,New
+PBI00317,20-Oct-2025,Strawberry,Cup,3,?65.00,?195.00,Coimbatore,Cash,New
+PBI00798,20-Oct-2025,Strawberry,Cup,2,?65.00,?130.00,Kochi,Cash,New
+PBI00752,21-Oct-2025,Tender Coconut,Cup,2,?90.00,?180.00,Hyderabad,Card,Returning
+PBI00033,21-Oct-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Mysuru,Cash,Returning
+PBI00958,21-Oct-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Pune,Card,Returning
+PBI00969,21-Oct-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Mumbai,UPI,Returning
+PBI00513,22-Oct-2025,Vanilla,Cup,2,?60.00,?120.00,Pune,Wallet,Returning
+PBI00718,22-Oct-2025,Butterscotch,Cone,2,?80.00,?160.00,Coimbatore,UPI,New
+PBI00193,22-Oct-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Mysuru,UPI,Returning
+PBI00161,23-Oct-2025,Pistachio,Family Pack,5,?280.00,"?1,400.00",Kochi,UPI,New
+PBI00812,23-Oct-2025,Chocolate,Cup,3,?70.00,?210.00,Mumbai,UPI,New
+PBI00900,24-Oct-2025,Black Currant,Cone,5,?85.00,?425.00,Mumbai,Card,New
+PBI00310,25-Oct-2025,Belgian Chocolate,Family Pack,6,?250.00,"?1,500.00",Hyderabad,UPI,Returning
+PBI00815,25-Oct-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Coimbatore,Card,New
+PBI00885,28-Oct-2025,Chocolate,Cup,2,?70.00,?140.00,Hyderabad,UPI,New
+PBI00158,29-Oct-2025,Tender Coconut,Cup,3,?90.00,?270.00,Pune,UPI,New
+PBI00050,29-Oct-2025,Mango,Cone,3,?75.00,?225.00,Hyderabad,Card,New
+PBI00245,30-Oct-2025,Mango,Cone,3,?75.00,?225.00,Pune,Card,Returning
+PBI00573,30-Oct-2025,Cookies & Cream,Family Pack,5,?220.00,"?1,100.00",Coimbatore,UPI,Returning
+PBI00301,31-Oct-2025,Chocolate,Cup,2,?70.00,?140.00,Mumbai,Card,New
+PBI00039,31-Oct-2025,Mango,Cone,5,?75.00,?375.00,Chennai,UPI,New
+PBI00299,01-Nov-2025,Vanilla,Cup,2,?60.00,?120.00,Pune,UPI,Returning
+PBI00387,01-Nov-2025,Strawberry,Cup,1,?65.00,?65.00,Mumbai,Card,Returning
+PBI00405,01-Nov-2025,Strawberry,Cup,2,?65.00,?130.00,Mumbai,Cash,New
+PBI00215,01-Nov-2025,Pistachio,Family Pack,3,?280.00,?840.00,Hyderabad,Wallet,Returning
+PBI00617,01-Nov-2025,Pistachio,Family Pack,2,?280.00,?560.00,Bengaluru,UPI,Returning
+PBI00854,02-Nov-2025,Black Currant,Cone,4,?85.00,?340.00,Bengaluru,UPI,Returning
+PBI00810,02-Nov-2025,Vanilla,Cup,5,?60.00,?300.00,Hyderabad,UPI,Returning
+PBI00111,02-Nov-2025,Vanilla,Cup,3,?60.00,?180.00,Mumbai,UPI,Returning
+PBI00523,03-Nov-2025,Strawberry,Cup,5,?65.00,?325.00,Coimbatore,Card,Returning
+PBI00007,03-Nov-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Kochi,UPI,Returning
+PBI00452,03-Nov-2025,Black Currant,Cone,3,?85.00,?255.00,Mumbai,Cash,Returning
+PBI00288,04-Nov-2025,Chocolate,Cup,1,?70.00,?70.00,Kochi,UPI,New
+PBI00061,04-Nov-2025,Chocolate,Cup,2,?70.00,?140.00,Pune,UPI,Returning
+PBI00914,04-Nov-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Coimbatore,Card,Returning
+PBI00910,04-Nov-2025,Mango,Cone,2,?75.00,?150.00,Hyderabad,Card,Returning
+PBI00346,04-Nov-2025,Butterscotch,Cone,3,?80.00,?240.00,Pune,UPI,New
+PBI00352,04-Nov-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Pune,UPI,New
+PBI00190,05-Nov-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Bengaluru,UPI,Returning
+PBI00846,05-Nov-2025,Belgian Chocolate,Family Pack,5,?250.00,"?1,250.00",Mumbai,Card,Returning
+PBI00615,05-Nov-2025,Black Currant,Cone,5,?85.00,?425.00,Mumbai,UPI,Returning
+PBI00533,06-Nov-2025,Black Currant,Cone,3,?85.00,?255.00,Mumbai,UPI,New
+PBI00766,06-Nov-2025,Vanilla,Cup,2,?60.00,?120.00,Coimbatore,Card,New
+PBI00493,06-Nov-2025,Black Currant,Cone,1,?85.00,?85.00,Chennai,Cash,New
+PBI00738,06-Nov-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Chennai,UPI,New
+PBI00638,07-Nov-2025,Cookies & Cream,Family Pack,5,?220.00,"?1,100.00",Hyderabad,Cash,New
+PBI00094,08-Nov-2025,Vanilla,Cup,1,?60.00,?60.00,Pune,Card,Returning
+PBI00534,09-Nov-2025,Vanilla,Cup,1,?60.00,?60.00,Mysuru,Cash,New
+PBI00849,09-Nov-2025,Tender Coconut,Cup,4,?90.00,?360.00,Mumbai,UPI,Returning
+PBI00175,09-Nov-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Kochi,Cash,New
+PBI00219,09-Nov-2025,Tender Coconut,Cup,1,?90.00,?90.00,Mysuru,Card,New
+PBI00404,09-Nov-2025,Mango,Cone,6,?75.00,?450.00,Mysuru,UPI,Returning
+PBI00652,10-Nov-2025,Vanilla,Cup,5,?60.00,?300.00,Bengaluru,UPI,Returning
+PBI00665,10-Nov-2025,Mango,Cone,2,?75.00,?150.00,Pune,Card,Returning
+PBI00639,10-Nov-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Bengaluru,UPI,Returning
+PBI00927,11-Nov-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Coimbatore,UPI,Returning
+PBI00689,11-Nov-2025,Mango,Cone,6,?75.00,?450.00,Hyderabad,Cash,Returning
+PBI00483,11-Nov-2025,Mango,Cone,2,?75.00,?150.00,Mumbai,Card,New
+PBI00570,11-Nov-2025,Pistachio,Family Pack,1,?280.00,?280.00,Mysuru,Wallet,New
+PBI00368,11-Nov-2025,Tender Coconut,Cup,3,?90.00,?270.00,Pune,UPI,Returning
+PBI00596,11-Nov-2025,Strawberry,Cup,3,?65.00,?195.00,Bengaluru,Wallet,New
+PBI00808,12-Nov-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Coimbatore,Cash,New
+PBI00227,12-Nov-2025,Mango,Cone,6,?75.00,?450.00,Mysuru,Cash,Returning
+PBI00250,12-Nov-2025,Tender Coconut,Cup,3,?90.00,?270.00,Pune,UPI,New
+PBI00664,13-Nov-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Bengaluru,Cash,Returning
+PBI00048,13-Nov-2025,Strawberry,Cup,3,?65.00,?195.00,Coimbatore,Cash,New
+PBI00262,14-Nov-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Coimbatore,Cash,Returning
+PBI00989,14-Nov-2025,Vanilla,Cup,1,?60.00,?60.00,Mysuru,UPI,Returning
+PBI00134,14-Nov-2025,Belgian Chocolate,Family Pack,5,?250.00,"?1,250.00",Kochi,UPI,New
+PBI00603,14-Nov-2025,Chocolate,Cup,2,?70.00,?140.00,Chennai,Cash,New
+PBI00626,15-Nov-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Mysuru,Cash,New
+PBI00715,15-Nov-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Bengaluru,Card,Returning
+PBI00915,16-Nov-2025,Cookies & Cream,Family Pack,1,?220.00,?220.00,Mumbai,UPI,Returning
+PBI00589,17-Nov-2025,Pistachio,Family Pack,1,?280.00,?280.00,Bengaluru,Card,Returning
+PBI00471,17-Nov-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Mysuru,Card,Returning
+PBI00339,17-Nov-2025,Black Currant,Cone,4,?85.00,?340.00,Hyderabad,Cash,Returning
+PBI00697,18-Nov-2025,Mango,Cone,4,?75.00,?300.00,Mysuru,Card,Returning
+PBI00781,19-Nov-2025,Tender Coconut,Cup,1,?90.00,?90.00,Bengaluru,Cash,New
+PBI00502,19-Nov-2025,Black Currant,Cone,2,?85.00,?170.00,Coimbatore,UPI,New
+PBI00052,19-Nov-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Mysuru,Cash,Returning
+PBI00920,20-Nov-2025,Pistachio,Family Pack,2,?280.00,?560.00,Chennai,Card,New
+PBI00576,20-Nov-2025,Tender Coconut,Cup,5,?90.00,?450.00,Mumbai,UPI,New
+PBI00805,20-Nov-2025,Chocolate,Cup,1,?70.00,?70.00,Bengaluru,UPI,Returning
+PBI00633,20-Nov-2025,Vanilla,Cup,4,?60.00,?240.00,Pune,UPI,Returning
+PBI00588,20-Nov-2025,Butterscotch,Cone,3,?80.00,?240.00,Chennai,Card,New
+PBI00481,21-Nov-2025,Belgian Chocolate,Family Pack,6,?250.00,"?1,500.00",Chennai,Wallet,Returning
+PBI00392,21-Nov-2025,Pistachio,Family Pack,3,?280.00,?840.00,Mysuru,UPI,New
+PBI00796,21-Nov-2025,Tender Coconut,Cup,1,?90.00,?90.00,Hyderabad,UPI,Returning
+PBI00521,21-Nov-2025,Pistachio,Family Pack,1,?280.00,?280.00,Hyderabad,UPI,New
+PBI00965,22-Nov-2025,Black Currant,Cone,3,?85.00,?255.00,Hyderabad,Cash,New
+PBI00676,22-Nov-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Mumbai,Card,New
+PBI00728,24-Nov-2025,Belgian Chocolate,Family Pack,5,?250.00,"?1,250.00",Kochi,Card,Returning
+PBI00905,25-Nov-2025,Vanilla,Cup,2,?60.00,?120.00,Bengaluru,UPI,New
+PBI00142,25-Nov-2025,Vanilla,Cup,1,?60.00,?60.00,Kochi,UPI,Returning
+PBI00179,26-Nov-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Mumbai,UPI,New
+PBI00555,27-Nov-2025,Chocolate,Cup,4,?70.00,?280.00,Hyderabad,Cash,New
+PBI00925,27-Nov-2025,Tender Coconut,Cup,1,?90.00,?90.00,Pune,UPI,Returning
+PBI00468,27-Nov-2025,Tender Coconut,Cup,2,?90.00,?180.00,Chennai,Card,Returning
+PBI00557,28-Nov-2025,Mango,Cone,2,?75.00,?150.00,Chennai,UPI,New
+PBI00582,28-Nov-2025,Black Currant,Cone,3,?85.00,?255.00,Hyderabad,Card,Returning
+PBI00891,29-Nov-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Pune,UPI,Returning
+PBI00850,30-Nov-2025,Strawberry,Cup,3,?65.00,?195.00,Bengaluru,UPI,New
+PBI00306,30-Nov-2025,Butterscotch,Cone,2,?80.00,?160.00,Hyderabad,Cash,Returning
+PBI00283,30-Nov-2025,Chocolate,Cup,1,?70.00,?70.00,Mumbai,Card,New
+PBI00937,30-Nov-2025,Pistachio,Family Pack,1,?280.00,?280.00,Mysuru,UPI,Returning
+PBI00953,30-Nov-2025,Pistachio,Family Pack,1,?280.00,?280.00,Hyderabad,Wallet,New
+PBI00991,30-Nov-2025,Tender Coconut,Cup,1,?90.00,?90.00,Kochi,Cash,New
+PBI00763,01-Dec-2025,Vanilla,Cup,1,?60.00,?60.00,Chennai,UPI,New
+PBI00660,01-Dec-2025,Butterscotch,Cone,6,?80.00,?480.00,Chennai,UPI,Returning
+PBI00631,01-Dec-2025,Chocolate,Cup,4,?70.00,?280.00,Pune,Card,Returning
+PBI00967,01-Dec-2025,Tender Coconut,Cup,3,?90.00,?270.00,Hyderabad,UPI,Returning
+PBI00115,01-Dec-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Bengaluru,Card,New
+PBI00336,02-Dec-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Bengaluru,UPI,New
+PBI00719,03-Dec-2025,Vanilla,Cup,1,?60.00,?60.00,Chennai,Card,Returning
+PBI00782,03-Dec-2025,Pistachio,Family Pack,1,?280.00,?280.00,Coimbatore,Cash,Returning
+PBI00983,04-Dec-2025,Butterscotch,Cone,3,?80.00,?240.00,Kochi,Card,New
+PBI00465,04-Dec-2025,Chocolate,Cup,1,?70.00,?70.00,Pune,Card,Returning
+PBI00401,04-Dec-2025,Tender Coconut,Cup,3,?90.00,?270.00,Mumbai,Cash,Returning
+PBI00807,05-Dec-2025,Mango,Cone,4,?75.00,?300.00,Chennai,UPI,Returning
+PBI00693,05-Dec-2025,Vanilla,Cup,3,?60.00,?180.00,Hyderabad,UPI,New
+PBI00656,05-Dec-2025,Strawberry,Cup,4,?65.00,?260.00,Mumbai,Cash,New
+PBI00821,06-Dec-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Mysuru,Cash,Returning
+PBI00072,06-Dec-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Chennai,Cash,Returning
+PBI00751,06-Dec-2025,Vanilla,Cup,4,?60.00,?240.00,Mumbai,Card,Returning
+PBI00897,06-Dec-2025,Black Currant,Cone,2,?85.00,?170.00,Mumbai,Cash,Returning
+PBI00488,07-Dec-2025,Mango,Cone,6,?75.00,?450.00,Kochi,Cash,New
+PBI00057,08-Dec-2025,Strawberry,Cup,2,?65.00,?130.00,Kochi,Wallet,Returning
+PBI00334,08-Dec-2025,Mango,Cone,2,?75.00,?150.00,Hyderabad,Card,New
+PBI00303,09-Dec-2025,Black Currant,Cone,3,?85.00,?255.00,Hyderabad,Wallet,New
+PBI00435,09-Dec-2025,Strawberry,Cup,3,?65.00,?195.00,Bengaluru,UPI,New
+PBI00487,09-Dec-2025,Strawberry,Cup,2,?65.00,?130.00,Mysuru,UPI,New
+PBI00688,09-Dec-2025,Belgian Chocolate,Family Pack,2,?250.00,?500.00,Mysuru,UPI,Returning
+PBI00970,09-Dec-2025,Chocolate,Cup,2,?70.00,?140.00,Bengaluru,Card,Returning
+PBI00583,09-Dec-2025,Tender Coconut,Cup,2,?90.00,?180.00,Pune,Card,New
+PBI00978,10-Dec-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Bengaluru,UPI,Returning
+PBI00235,10-Dec-2025,Strawberry,Cup,1,?65.00,?65.00,Chennai,Card,Returning
+PBI00725,11-Dec-2025,Pistachio,Family Pack,2,?280.00,?560.00,Mumbai,Card,New
+PBI00904,11-Dec-2025,Chocolate,Cup,3,?70.00,?210.00,Kochi,UPI,Returning
+PBI00774,12-Dec-2025,Chocolate,Cup,3,?70.00,?210.00,Pune,UPI,Returning
+PBI00162,12-Dec-2025,Butterscotch,Cone,1,?80.00,?80.00,Bengaluru,UPI,New
+PBI00861,12-Dec-2025,Cookies & Cream,Family Pack,2,?220.00,?440.00,Pune,Card,New
+PBI00165,13-Dec-2025,Vanilla,Cup,3,?60.00,?180.00,Chennai,UPI,New
+PBI00337,13-Dec-2025,Chocolate,Cup,1,?70.00,?70.00,Pune,Wallet,Returning
+PBI00889,14-Dec-2025,Vanilla,Cup,4,?60.00,?240.00,Chennai,UPI,New
+PBI00453,14-Dec-2025,Butterscotch,Cone,2,?80.00,?160.00,Mumbai,Wallet,New
+PBI00621,14-Dec-2025,Vanilla,Cup,2,?60.00,?120.00,Bengaluru,UPI,Returning
+PBI00228,15-Dec-2025,Strawberry,Cup,4,?65.00,?260.00,Coimbatore,Cash,Returning
+PBI00470,16-Dec-2025,Belgian Chocolate,Family Pack,4,?250.00,"?1,000.00",Bengaluru,UPI,New
+PBI00362,16-Dec-2025,Black Currant,Cone,4,?85.00,?340.00,Coimbatore,UPI,New
+PBI00749,17-Dec-2025,Chocolate,Cup,5,?70.00,?350.00,Kochi,UPI,New
+PBI00500,18-Dec-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Pune,UPI,New
+PBI00936,18-Dec-2025,Butterscotch,Cone,2,?80.00,?160.00,Bengaluru,UPI,New
+PBI00829,19-Dec-2025,Mango,Cone,3,?75.00,?225.00,Bengaluru,Cash,New
+PBI00271,20-Dec-2025,Butterscotch,Cone,4,?80.00,?320.00,Mysuru,Card,Returning
+PBI00649,20-Dec-2025,Strawberry,Cup,2,?65.00,?130.00,Bengaluru,Cash,Returning
+PBI00998,22-Dec-2025,Black Currant,Cone,1,?85.00,?85.00,Hyderabad,Card,Returning
+PBI00802,22-Dec-2025,Black Currant,Cone,2,?85.00,?170.00,Kochi,UPI,New
+PBI00801,22-Dec-2025,Strawberry,Cup,3,?65.00,?195.00,Mumbai,UPI,Returning
+PBI00140,22-Dec-2025,Strawberry,Cup,1,?65.00,?65.00,Mysuru,UPI,Returning
+PBI00685,22-Dec-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Chennai,UPI,Returning
+PBI00939,23-Dec-2025,Pistachio,Family Pack,3,?280.00,?840.00,Mumbai,UPI,Returning
+PBI00921,24-Dec-2025,Butterscotch,Cone,2,?80.00,?160.00,Chennai,Card,Returning
+PBI00173,25-Dec-2025,Strawberry,Cup,2,?65.00,?130.00,Mysuru,Card,Returning
+PBI00260,26-Dec-2025,Strawberry,Cup,5,?65.00,?325.00,Bengaluru,Card,New
+PBI00548,26-Dec-2025,Butterscotch,Cone,2,?80.00,?160.00,Hyderabad,Cash,Returning
+PBI00169,26-Dec-2025,Vanilla,Cup,2,?60.00,?120.00,Coimbatore,UPI,Returning
+PBI00747,26-Dec-2025,Tender Coconut,Cup,1,?90.00,?90.00,Coimbatore,Card,Returning
+PBI00758,26-Dec-2025,Strawberry,Cup,3,?65.00,?195.00,Hyderabad,UPI,Returning
+PBI00293,27-Dec-2025,Tender Coconut,Cup,2,?90.00,?180.00,Mysuru,Wallet,New
+PBI00907,27-Dec-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Mysuru,Cash,New
+PBI00093,27-Dec-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Mumbai,UPI,Returning
+PBI00529,27-Dec-2025,Cookies & Cream,Family Pack,4,?220.00,?880.00,Mysuru,Cash,Returning
+PBI00456,28-Dec-2025,Vanilla,Cup,2,?60.00,?120.00,Mumbai,Cash,New
+PBI00378,28-Dec-2025,Chocolate,Cup,1,?70.00,?70.00,Mysuru,Card,Returning
+PBI00987,29-Dec-2025,Vanilla,Cup,4,?60.00,?240.00,Chennai,Wallet,Returning
+PBI00894,29-Dec-2025,Cookies & Cream,Family Pack,3,?220.00,?660.00,Mumbai,Cash,Returning
+PBI00944,29-Dec-2025,Butterscotch,Cone,2,?80.00,?160.00,Pune,Card,New
+PBI00183,30-Dec-2025,Belgian Chocolate,Family Pack,1,?250.00,?250.00,Pune,Cash,Returning
+PBI00429,30-Dec-2025,Pistachio,Family Pack,2,?280.00,?560.00,Mysuru,Card,Returning
+PBI00398,30-Dec-2025,Tender Coconut,Cup,2,?90.00,?180.00,Hyderabad,UPI,New
+PBI00397,30-Dec-2025,Pistachio,Family Pack,4,?280.00,"?1,120.00",Coimbatore,UPI,New
+PBI00698,30-Dec-2025,Belgian Chocolate,Family Pack,3,?250.00,?750.00,Hyderabad,UPI,Returning
+PBI00377,30-Dec-2025,Mango,Cone,5,?75.00,?375.00,Hyderabad,UPI,Returning
+PBI00526,30-Dec-2025,Vanilla,Cup,3,?60.00,?180.00,Bengaluru,UPI,New
+PBI00126,31-Dec-2025,Tender Coconut,Cup,1,?90.00,?90.00,Coimbatore,UPI,Returning
+PBI00682,31-Dec-2025,Strawberry,Cup,3,?65.00,?195.00,Coimbatore,UPI,New
+PBI00202,31-Dec-2025,Tender Coconut,Cup,1,?90.00,?90.00,Mysuru,Cash,Returning
+PBI00825,31-Dec-2025,Mango,Cone,3,?75.00,?225.00,Coimbatore,UPI,Returning
+PBI00297,31-Dec-2025,Vanilla,Cup,1,?60.00,?60.00,Pune,Cash,New
